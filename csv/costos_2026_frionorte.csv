@@ -1,0 +1,1446 @@
+﻿id_origen;periodo;hoja;rubro;concepto;area;tipo_costo;clasificacion;patente;importe
+1;2026-01-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;38280.00
+1;2026-02-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;41760.00
+1;2026-03-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;41760.00
+1;2026-04-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;41760.00
+1;2026-05-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;41760.00
+1;2026-06-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;41760.00
+1;2026-07-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;52200.00
+1;2026-08-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;52200.00
+1;2026-09-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;52200.00
+2;2026-09-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;1668.10
+3;2026-01-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;14105.91
+3;2026-02-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;6455.82
+3;2026-03-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;7864.88
+3;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;5182.56
+3;2026-06-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;0.95
+3;2026-07-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;0.95
+4;2026-01-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;14004.68
+4;2026-02-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;9199.78
+4;2026-03-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;6143.15
+4;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;11338.17
+4;2026-05-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;4343.85
+4;2026-06-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;2376.48
+4;2026-07-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;4749.00
+4;2026-08-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;2454.56
+4;2026-09-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;3184.76
+5;2026-01-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;153.12
+5;2026-02-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;167.04
+5;2026-03-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;167.04
+5;2026-05-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;167.04
+5;2026-06-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;167.04
+5;2026-07-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;208.80
+5;2026-08-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;229.08
+5;2026-09-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;244.48
+6;2026-03-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;5.69
+6;2026-05-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;0.52
+6;2026-06-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;23.46
+6;2026-07-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;16.33
+6;2026-08-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;88.18
+6;2026-09-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;153.87
+7;2026-03-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;355.51
+7;2026-05-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;30.05
+7;2026-06-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;1348.58
+7;2026-07-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;938.71
+7;2026-08-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;5070.70
+7;2026-09-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;8920.71
+8;2026-01-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;82284.45
+8;2026-02-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;32279.07
+8;2026-05-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;1252.80
+9;2026-01-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8038.80
+9;2026-02-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8769.60
+9;2026-03-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8806.93
+9;2026-04-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8769.60
+9;2026-05-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8772.75
+9;2026-06-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8911.20
+9;2026-07-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;11060.57
+9;2026-08-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;11494.43
+9;2026-09-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;12248.97
+10;2026-01-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1148.40
+10;2026-02-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1252.80
+10;2026-03-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1252.80
+10;2026-04-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1252.80
+10;2026-06-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1252.80
+10;2026-07-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1566.00
+10;2026-08-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1642.06
+10;2026-09-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1749.86
+11;2026-04-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;8720.06
+11;2026-07-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;10129.16
+12;2026-07-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;4961.09
+13;2026-01-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;256.75
+13;2026-02-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;262.16
+13;2026-03-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;271.94
+13;2026-04-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;286.14
+13;2026-05-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;299.06
+13;2026-06-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;187.18
+13;2026-08-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;159.08
+13;2026-09-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;161.95
+14;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;34800.00
+15;2026-01-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;40020.00
+15;2026-02-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;40020.00
+15;2026-03-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;40020.00
+15;2026-04-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;40020.00
+15;2026-05-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;48024.00
+15;2026-06-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;48024.00
+15;2026-07-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;48024.00
+15;2026-08-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;48024.00
+15;2026-09-01;Bancos;Gastos bancarios;Comisiones bancarias;Estructura;Fijo;Financiero;;48024.00
+16;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;10440.00
+17;2026-01-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;160.08
+17;2026-02-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;160.08
+17;2026-03-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;160.08
+17;2026-04-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;0.51
+17;2026-05-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;256.24
+17;2026-06-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;192.10
+17;2026-07-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;223.14
+17;2026-08-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;192.10
+17;2026-09-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;192.10
+18;2026-01-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;1.14
+18;2026-03-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;0.59
+18;2026-04-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;205962.94
+18;2026-06-01;Bancos;Gastos bancarios;Impuesto de sellos;Estructura;Variable;Impuestos;;1.06
+19;2026-01-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;133601.70
+19;2026-02-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;194028.58
+19;2026-03-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;124301.63
+19;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;231390.61
+19;2026-05-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;115305.55
+19;2026-06-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;161661.73
+19;2026-07-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;292406.87
+19;2026-08-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;134514.89
+19;2026-09-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;330173.18
+20;2026-01-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;200296.70
+20;2026-02-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;200754.46
+20;2026-03-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;140491.58
+20;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;57.39
+20;2026-05-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;106431.55
+20;2026-06-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;180458.91
+20;2026-07-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;260389.46
+20;2026-08-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;202182.64
+20;2026-09-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;360183.43
+21;2026-01-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;128.43
+21;2026-03-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;66.91
+21;2026-04-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;6.03
+21;2026-06-01;Bancos;Gastos bancarios;Intereses bancarios;Estructura;Variable;Financiero;;87.11
+22;2026-01-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;13.48
+22;2026-03-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;7.02
+22;2026-04-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;17543.41
+22;2026-06-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;9.15
+22;2026-07-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;13253.99
+23;2026-01-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8404.20
+23;2026-02-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8404.20
+23;2026-03-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;8404.20
+23;2026-05-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;13715.74
+23;2026-06-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;10085.04
+23;2026-07-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1744.59
+23;2026-08-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;10085.04
+23;2026-09-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;10085.04
+24;2026-01-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1200.60
+24;2026-02-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1200.60
+24;2026-03-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1200.60
+24;2026-04-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;2506.20
+24;2026-05-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1921.80
+24;2026-06-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1440.72
+24;2026-08-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1440.72
+24;2026-09-01;Bancos;Gastos bancarios;IVA y percepciones sobre gastos bancarios;Estructura;Variable;Impuestos;;1440.72
+25;2026-01-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;779343.17
+25;2026-02-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;970142.88
+25;2026-07-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;95772.04
+25;2026-08-01;Bancos;Gastos bancarios;Percepciones de Ingresos Brutos;Estructura;Variable;Impuestos;;44838.30
+26;2026-05-01;Bancos;Gastos bancarios;Cheques rechazados: multas y comisiones;Estructura;Variable;Financiero;;10690.56
+27;2026-05-01;Bancos;Gastos bancarios;Cheques rechazados: multas y comisiones;Estructura;Variable;Financiero;;1253.25
+28;2026-05-01;Bancos;Gastos bancarios;Cheques rechazados: multas y comisiones;Estructura;Variable;Financiero;;10690.56
+29;2026-01-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;40666.09
+29;2026-02-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;32040.33
+29;2026-03-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;70100.30
+29;2026-04-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;42262.85
+29;2026-05-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;21217.69
+29;2026-06-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;64328.28
+29;2026-07-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;54554.49
+29;2026-08-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;144819.38
+29;2026-09-01;Bancos;Gastos bancarios;Impuesto a débitos y créditos bancarios;Estructura;Variable;Impuestos;;68564.30
+30;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;177338.68
+30;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;250572.55
+30;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;330010.47
+30;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;406929.58
+30;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;367694.52
+30;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;231850.27
+30;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;204943.58
+30;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;65207.41
+31;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;82541.19
+31;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;108959.20
+31;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;236369.08
+31;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;129313.36
+31;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;128671.53
+31;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;197749.04
+31;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;148278.00
+31;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;86946.73
+31;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;102836.28
+32;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;710699.44
+32;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;647401.83
+32;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;91351.45
+32;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;818830.18
+32;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;551796.00
+32;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;562564.97
+32;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;492891.25
+32;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;610382.33
+32;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;448896.20
+33;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;334689.35
+33;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;308837.03
+33;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;377171.62
+33;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;376687.00
+33;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;343489.17
+33;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;272704.28
+33;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;318139.57
+33;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;283204.74
+33;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;404445.08
+34;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AJ258KV;52578.61
+34;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AJ258KV;338720.17
+34;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AJ258KV;352792.90
+34;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AJ258KV;405234.27
+34;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;AJ258KV;433886.20
+35;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;146283.96
+35;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;212725.65
+35;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;143302.17
+35;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;111120.07
+35;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;121846.30
+35;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;67403.05
+36;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;363346.67
+36;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;72495.60
+36;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;404825.49
+36;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;456732.55
+36;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;277082.74
+36;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;357585.58
+36;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;284223.40
+36;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;210037.20
+36;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;639779.01
+37;2026-01-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;403312.49
+37;2026-02-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;45951.35
+37;2026-03-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;745041.45
+37;2026-04-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;765307.09
+37;2026-05-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;849017.03
+37;2026-06-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;424494.12
+37;2026-07-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;418616.04
+37;2026-08-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;447413.88
+37;2026-09-01;Combustible;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;815533.20
+38;2026-05-01;Excepcionales;Equipamiento;Instalación de GPS en unidad nueva;Flota;Fijo;Inversión;AJ258KV;80040.00
+39;2026-01-01;Excepcionales;Descuentos a clientes;Descuento por mercadería no entregada – Factoría Dulce;Estructura;Variable;Ajuste de ingresos;;489009.60
+40;2026-04-01;Excepcionales;Descuentos a clientes;Descuento por mercadería dañada – Amapola y Verdelia;Estructura;Variable;Ajuste de ingresos;;979279.82
+41;2026-05-01;Excepcionales;Descuentos a clientes;Descuento por mercadería descongelada – Polar Cream;Estructura;Variable;Ajuste de ingresos;;142819.20
+41;2026-08-01;Excepcionales;Descuentos a clientes;Descuento por mercadería descongelada – Polar Cream;Estructura;Variable;Ajuste de ingresos;;53007.20
+42;2026-06-01;Excepcionales;Descuentos a clientes;Descuento por pérdida de cadena de frío – Finca Los Aromos;Estructura;Variable;Ajuste de ingresos;;1057848.37
+43;2026-04-01;Excepcionales;Descuentos a clientes;Descuento comercial por reclamo de tarifas – Verdelia;Estructura;Variable;Ajuste de ingresos;;696000.00
+43;2026-05-01;Excepcionales;Descuentos a clientes;Descuento comercial por reclamo de tarifas – Verdelia;Estructura;Variable;Ajuste de ingresos;;696000.00
+44;2026-01-01;Excepcionales;Incobrables;Saldo incobrable – Amapola;Estructura;Variable;Incobrables;;32155.20
+44;2026-02-01;Excepcionales;Incobrables;Saldo incobrable – Amapola;Estructura;Variable;Incobrables;;40785.60
+44;2026-03-01;Excepcionales;Incobrables;Saldo incobrable – Amapola;Estructura;Variable;Incobrables;;40785.60
+44;2026-04-01;Excepcionales;Incobrables;Saldo incobrable – Amapola;Estructura;Variable;Incobrables;;40785.60
+44;2026-05-01;Excepcionales;Incobrables;Saldo incobrable – Amapola;Estructura;Variable;Incobrables;;20392.80
+45;2026-07-01;Excepcionales;Incobrables;Saldo incobrable – Ñandubay;Estructura;Variable;Incobrables;;116040.46
+45;2026-08-01;Excepcionales;Incobrables;Saldo incobrable – Ñandubay;Estructura;Variable;Incobrables;;33909.12
+46;2026-01-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;484360.90
+46;2026-02-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;418843.03
+46;2026-03-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;423206.87
+46;2026-04-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;382237.76
+46;2026-05-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;340199.02
+46;2026-06-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;310751.52
+46;2026-07-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;280548.69
+46;2026-08-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;249568.35
+46;2026-09-01;Financiacion;Planes de pago impositivos;Cuotas de planes de pago ARCA;Estructura;Fijo;Impuestos;;356490.71
+47;2026-01-01;Financiacion;Planes de pago impositivos;Plan de pago ARCA – IVA;Estructura;Fijo;Impuestos;;4677.09
+47;2026-03-01;Financiacion;Planes de pago impositivos;Plan de pago ARCA – IVA;Estructura;Fijo;Impuestos;;3321.56
+48;2026-03-01;Financiacion;Planes de pago impositivos;Plan de pago ARCA – cargas sociales;Estructura;Fijo;Impuestos;;14345.67
+48;2026-05-01;Financiacion;Planes de pago impositivos;Plan de pago ARCA – cargas sociales;Estructura;Fijo;Impuestos;;34728.58
+49;2026-01-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;439151.34
+49;2026-02-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;436024.85
+49;2026-03-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;433143.64
+49;2026-04-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;430407.97
+49;2026-05-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;427120.05
+49;2026-06-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;423972.43
+49;2026-07-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;421870.11
+49;2026-08-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;417391.89
+49;2026-09-01;Financiacion;Préstamos;Cuota de préstamo bancario;Estructura;Fijo;Financiero;;414770.99
+50;2026-04-01;Financiacion;Préstamos;Cuota de crédito vehicular;Estructura;Fijo;Financiero;;37787.32
+50;2026-06-01;Financiacion;Préstamos;Cuota de crédito vehicular;Estructura;Fijo;Financiero;;37787.32
+50;2026-07-01;Financiacion;Préstamos;Cuota de crédito vehicular;Estructura;Fijo;Financiero;;43165.81
+50;2026-09-01;Financiacion;Préstamos;Cuota de crédito vehicular;Estructura;Fijo;Financiero;;29835.43
+51;2026-02-01;Gastos de libreria;Librería;Resmas de papel;Estructura;Variable;Costo operativo;;36978.48
+51;2026-05-01;Gastos de libreria;Librería;Resmas de papel;Estructura;Variable;Costo operativo;;36978.48
+51;2026-08-01;Gastos de libreria;Librería;Resmas de papel;Estructura;Variable;Costo operativo;;59633.51
+52;2026-03-01;Gastos de libreria;Librería;Tóner;Estructura;Variable;Costo operativo;;36813.22
+52;2026-05-01;Gastos de libreria;Librería;Tóner;Estructura;Variable;Costo operativo;;20017.19
+52;2026-08-01;Gastos de libreria;Librería;Tóner;Estructura;Variable;Costo operativo;;26068.36
+53;2026-04-01;Gastos de libreria;Librería;Rollos para etiquetas;Estructura;Variable;Costo operativo;;4193.94
+54;2026-02-01;Gastos de libreria;Librería;Impresión de hojas de ruta;Estructura;Variable;Costo operativo;;37865.88
+55;2026-01-01;Gastos de libreria;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;12960.13
+55;2026-04-01;Gastos de libreria;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;79881.38
+55;2026-05-01;Gastos de libreria;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;16440.91
+56;2026-01-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;111360.00
+56;2026-02-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;111360.00
+56;2026-03-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;111360.00
+56;2026-04-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;111360.00
+56;2026-05-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;121800.00
+56;2026-06-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;121800.00
+56;2026-07-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;295800.00
+56;2026-08-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;121800.00
+56;2026-09-01;Honorarios;Honorarios;Honorarios contables;Estructura;Fijo;Costo operativo;;1444200.00
+57;2026-01-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;61248.00
+57;2026-02-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;61248.00
+57;2026-03-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-04-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-05-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-06-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-07-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-08-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;74722.56
+57;2026-09-01;Honorarios;Honorarios;Hosting y sitio web;Estructura;Fijo;Costo operativo;;85975.49
+58;2026-03-01;Honorarios;Honorarios;Honorarios de escribanía;Estructura;Fijo;Costo operativo;;14003.52
+59;2026-08-01;Honorarios;Honorarios;Honorarios legales;Estructura;Fijo;Costo operativo;;195435.99
+60;2026-04-01;Honorarios;Honorarios;Consultoría de recursos humanos;Estructura;Fijo;Costo operativo;;1252800.00
+61;2026-03-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-04-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+61;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;11971.55
+62;2026-03-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-04-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+62;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;16804.15
+63;2026-03-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-04-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+63;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;51567.20
+64;2026-03-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-04-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+64;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;34120.70
+65;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AJ258KV;40140.76
+65;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AJ258KV;40140.76
+65;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AJ258KV;40140.76
+65;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AJ258KV;40140.76
+66;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;15220.13
+66;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;15220.13
+66;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;15220.13
+66;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;15220.13
+66;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;15220.13
+68;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;36874.08
+68;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;36874.08
+68;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;36874.08
+68;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;36874.08
+68;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;36874.08
+69;2026-05-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;112291.25
+69;2026-06-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;112291.25
+69;2026-07-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;112291.25
+69;2026-08-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;112291.25
+69;2026-09-01;Impuestos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;112291.25
+70;2026-01-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;31807.72
+70;2026-02-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-03-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-04-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-05-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+70;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+70;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+71;2026-01-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;31807.72
+71;2026-02-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-03-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-04-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-05-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+71;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+72;2026-02-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-03-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-04-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-05-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+72;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+72;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+73;2026-03-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+73;2026-04-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+73;2026-05-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+73;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+73;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+73;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+73;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+74;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+74;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+74;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+75;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+75;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+75;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+76;2026-06-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+76;2026-07-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+76;2026-08-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+76;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+77;2026-04-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+77;2026-05-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+78;2026-03-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;36353.29
+79;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+80;2026-09-01;Impuestos;Cargas sociales;Monotributo de choferes;Flota;Fijo;Costo operativo;;42478.40
+81;2026-06-01;Impuestos;Cargas sociales;Monotributo de personal de cámara;Cámara;Fijo;Costo operativo;;36353.29
+82;2026-01-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;4468.84
+82;2026-02-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;1316864.14
+82;2026-03-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;78060.72
+82;2026-04-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;562539.40
+82;2026-05-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;2509481.12
+82;2026-06-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;672003.97
+82;2026-07-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;2369121.35
+82;2026-08-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;1033130.05
+82;2026-09-01;Impuestos;Impuestos nacionales;IVA (saldo a pagar);Estructura;Variable;Impuestos;;1828934.26
+83;2026-04-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;19807.41
+83;2026-05-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;74136.41
+83;2026-07-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;1394.76
+83;2026-08-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;344089.29
+83;2026-09-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;402545.29
+84;2026-01-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;451850.36
+84;2026-02-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;517613.33
+84;2026-03-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;590684.03
+84;2026-04-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;685025.79
+84;2026-05-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;791439.62
+84;2026-06-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;630558.98
+84;2026-07-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;592642.89
+84;2026-08-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;545901.78
+84;2026-09-01;Impuestos;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;626471.56
+85;2026-01-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1177981.74
+85;2026-02-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1167393.23
+85;2026-03-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1092386.07
+85;2026-04-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1252386.89
+85;2026-05-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1274510.07
+85;2026-06-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1883534.84
+85;2026-07-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1328882.34
+85;2026-08-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1024782.40
+85;2026-09-01;Impuestos;Cargas sociales;Cargas sociales (F.931);Estructura;Fijo;Costo operativo;;1112661.06
+86;2026-01-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;23664.00
+86;2026-02-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;23664.00
+86;2026-03-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;23664.00
+86;2026-04-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;58464.00
+86;2026-05-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;58464.00
+86;2026-06-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;58464.00
+86;2026-07-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;61887.62
+86;2026-08-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;39209.86
+86;2026-09-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;38976.00
+87;2026-01-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;11701.17
+87;2026-02-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;12226.85
+87;2026-03-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;11948.50
+87;2026-04-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;13021.78
+87;2026-05-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;13251.48
+87;2026-06-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;19465.25
+87;2026-07-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15922.36
+87;2026-08-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;12115.24
+87;2026-09-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;11734.89
+88;2026-01-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;37443.74
+88;2026-02-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;37876.00
+88;2026-03-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;37648.53
+88;2026-04-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;40993.30
+88;2026-05-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;41678.80
+88;2026-06-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;61388.44
+88;2026-07-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;43076.23
+88;2026-08-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;33304.34
+88;2026-09-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;36975.43
+89;2026-01-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;14696.65
+89;2026-02-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15152.25
+89;2026-03-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;14711.35
+89;2026-04-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15018.46
+89;2026-05-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15259.80
+89;2026-06-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15501.14
+89;2026-07-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;15922.36
+89;2026-08-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;12115.24
+89;2026-09-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;12359.94
+90;2026-01-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;46935.71
+90;2026-02-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;48647.00
+90;2026-03-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;47060.68
+90;2026-04-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;51241.66
+90;2026-05-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;50678.71
+90;2026-06-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;76839.03
+90;2026-07-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;53460.55
+90;2026-08-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;41630.42
+90;2026-09-01;Impuestos;Cargas sociales;Aportes sindicales y obra social;Estructura;Fijo;Costo operativo;;46219.31
+91;2026-01-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;118321.11
+91;2026-02-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-03-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-04-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-05-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-06-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-07-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;135233.02
+91;2026-08-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;158015.81
+91;2026-09-01;Impuestos;Retiros de socios;Aportes personales socio B – monotributo;Estructura;Fijo;Retiro de socios;;158015.81
+92;2026-01-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;140281.36
+92;2026-02-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;144001.04
+92;2026-03-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-04-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-05-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-06-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-07-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-08-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+92;2026-09-01;Impuestos;Retiros de socios;Aportes personales socio B – autónomos;Estructura;Fijo;Retiro de socios;;164819.76
+93;2026-01-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;713807.13
+93;2026-02-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;713807.13
+93;2026-03-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;713807.13
+93;2026-04-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;713807.13
+93;2026-05-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;713807.13
+94;2026-08-01;Impuestos;Impuestos nacionales;Impuesto a las ganancias;Estructura;Fijo;Impuestos;;433114.84
+95;2026-01-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;39532.80
+95;2026-02-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;34312.80
+95;2026-03-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;19488.00
+95;2026-04-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;44961.60
+95;2026-05-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;24012.00
+95;2026-06-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;28605.60
+95;2026-07-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;25682.40
+95;2026-08-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;40716.00
+95;2026-09-01;Limpieza;Limpieza;Artículos de limpieza de oficina;Estructura;Fijo;Costo operativo;;22968.00
+96;2026-01-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;49416.00
+96;2026-02-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;67233.60
+96;2026-03-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;82754.40
+96;2026-04-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;73497.60
+96;2026-05-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;73497.60
+96;2026-06-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;73497.60
+96;2026-07-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;71131.20
+96;2026-08-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;61526.40
+96;2026-09-01;Limpieza;Limpieza;Personal de limpieza de oficina;Estructura;Fijo;Costo operativo;;93124.80
+97;2026-01-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AF327TQ;6341.65
+98;2026-03-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AF327TQ;32412.89
+98;2026-07-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AF327TQ;68449.59
+99;2026-02-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;8628.10
+99;2026-04-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;10928.93
+100;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;482738.64
+100;2026-03-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;403680.00
+100;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;245862.00
+100;2026-08-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;820444.80
+100;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;174000.00
+101;2026-01-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AE892LM;104400.12
+103;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;554846.71
+103;2026-02-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;5752.06
+103;2026-04-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;2088.00
+103;2026-05-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;439918.03
+103;2026-09-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;46016.53
+104;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;647280.00
+104;2026-02-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;196985.40
+104;2026-03-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;54233.71
+104;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;1517280.00
+104;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;647280.00
+104;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;260304.00
+104;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;261000.00
+106;2026-01-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AG145RN;94046.28
+106;2026-05-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AG145RN;91457.85
+106;2026-08-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AG145RN;145527.27
+107;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;8628.10
+107;2026-02-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;10354.39
+107;2026-03-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;1907353.01
+107;2026-08-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;43015.39
+107;2026-09-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;1362089.27
+108;2026-03-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;626400.00
+108;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;601344.00
+108;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;522000.00
+108;2026-07-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;355477.68
+108;2026-08-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;41760.00
+108;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;556800.00
+109;2026-04-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AH603JB;19557.02
+109;2026-06-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AH603JB;5752.06
+109;2026-08-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AH603JB;44544.00
+110;2026-01-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AH603JB;47281.98
+110;2026-03-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AH603JB;50042.98
+110;2026-06-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AH603JB;70750.41
+110;2026-09-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AH603JB;111360.00
+112;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;429508.56
+112;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;147252.89
+112;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;147252.89
+112;2026-07-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;147252.89
+112;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;104400.00
+113;2026-08-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AJ258KV;5752.06
+114;2026-08-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AJ258KV;77077.68
+115;2026-05-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AJ258KV;27437.35
+116;2026-05-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;KDP418;61248.00
+117;2026-02-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;KDP418;25050.25
+118;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;47199.59
+118;2026-03-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;264637.66
+118;2026-04-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;157223.34
+118;2026-05-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;59246.29
+119;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;348000.00
+119;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;625680.34
+119;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;247080.00
+121;2026-09-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;MHT527;201840.00
+122;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;94850.94
+122;2026-02-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;1010700.32
+122;2026-04-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;1010799.74
+122;2026-09-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;126325.00
+123;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;313200.00
+123;2026-02-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;313200.00
+123;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;824760.00
+123;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;59160.00
+123;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;59160.00
+123;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;1057920.00
+126;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;PCT205;161891.90
+128;2026-06-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;OSN934;35576.53
+128;2026-09-01;Mantenimiento;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;OSN934;180960.00
+129;2026-01-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;OSN934;134598.35
+129;2026-07-01;Mantenimiento;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;OSN934;155880.99
+130;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;357486.46
+130;2026-02-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;1725.62
+130;2026-04-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;38280.00
+130;2026-06-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;630426.43
+130;2026-08-01;Mantenimiento;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;17504.40
+131;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;1392000.00
+131;2026-02-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;74784.50
+131;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;83520.00
+131;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;41760.00
+131;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;1214520.00
+131;2026-08-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;609000.00
+135;2026-02-01;Mantenimiento;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;;139200.00
+136;2026-01-01;Mantenimiento;Mantenimiento;Service de cámaras;Cámara;Variable;Costo operativo;;278400.00
+137;2026-06-01;Mantenimiento;Mantenimiento;Repuestos de cámaras;Cámara;Variable;Costo operativo;;55219.83
+138;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;222720.00
+138;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;222720.00
+138;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;20880.00
+138;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;125280.00
+138;2026-07-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;48720.00
+138;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;285360.00
+139;2026-08-01;Mantenimiento;Mantenimiento;Limpieza de oficinas y depósito;Estructura;Variable;Costo operativo;;94656.00
+140;2026-08-01;Mantenimiento;Mantenimiento;Alquiler de volquete de oficinas y depósito;Estructura;Variable;Costo operativo;;104400.00
+142;2026-03-01;Mantenimiento;Mantenimiento;Ferretería e insumos de oficinas y depósito;Estructura;Variable;Costo operativo;;12667.20
+142;2026-04-01;Mantenimiento;Mantenimiento;Ferretería e insumos de oficinas y depósito;Estructura;Variable;Costo operativo;;9048.00
+142;2026-08-01;Mantenimiento;Mantenimiento;Ferretería e insumos de oficinas y depósito;Estructura;Variable;Costo operativo;;27875.84
+142;2026-09-01;Mantenimiento;Mantenimiento;Ferretería e insumos de oficinas y depósito;Estructura;Variable;Costo operativo;;40924.80
+143;2026-01-01;Mantenimiento;Mantenimiento;Repuestos de oficinas y depósito;Estructura;Variable;Costo operativo;;1392.00
+144;2026-01-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;2853.60
+144;2026-03-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;200264.34
+144;2026-04-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;71593.90
+144;2026-05-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;131544.00
+144;2026-06-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;18096.00
+144;2026-07-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;36888.00
+144;2026-08-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;194880.00
+144;2026-09-01;Mantenimiento;Mantenimiento;Mano de obra de oficinas y depósito;Estructura;Variable;Costo operativo;;410640.00
+145;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;22201.42
+145;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;25983.06
+145;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;26159.41
+145;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;39929.75
+145;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;61390.42
+145;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;34424.19
+145;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;23058.72
+145;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;2629.33
+145;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;6358.84
+146;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;15748.25
+146;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;11062.85
+146;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;29329.54
+146;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;109249.13
+146;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;23623.06
+146;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;15412.80
+146;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;9881.92
+146;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;333533.91
+146;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;5950.61
+147;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;183058.44
+147;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;214914.74
+147;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;13017.96
+147;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;175734.72
+147;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;415121.70
+147;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;401700.21
+147;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;431759.16
+147;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;17667.43
+147;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;240823.38
+148;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;45567.52
+148;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;36259.35
+148;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;29970.31
+148;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;33736.94
+148;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;72818.91
+148;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;58031.43
+148;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;51335.64
+148;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;47563.71
+148;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;71716.92
+149;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AJ258KV;1660.64
+149;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AJ258KV;46704.30
+149;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AJ258KV;143936.09
+149;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;AJ258KV;83360.77
+150;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;6228.11
+150;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;11872.34
+150;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;5812.21
+150;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;2906.11
+150;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;1522.25
+151;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;68401.05
+151;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;25237.16
+151;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;57513.21
+151;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;62520.31
+151;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;62896.66
+151;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;40347.65
+151;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;62038.91
+151;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;18465.42
+151;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;50925.99
+152;2026-01-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;91686.75
+152;2026-02-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;9433.35
+152;2026-03-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;172319.63
+152;2026-04-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;147855.97
+152;2026-05-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;324901.44
+152;2026-06-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;188337.18
+152;2026-07-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;195051.47
+152;2026-08-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;232717.48
+152;2026-09-01;Peajes;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;249151.64
+153;2026-01-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;48605.15
+153;2026-02-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;49685.63
+153;2026-03-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;52340.36
+153;2026-04-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;52340.36
+153;2026-05-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;53826.36
+153;2026-06-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;57051.66
+153;2026-07-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;57051.66
+153;2026-08-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;58311.35
+153;2026-09-01;Seguros;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;60655.13
+154;2026-08-01;Seguros;Seguros;Seguro de responsabilidad civil;Estructura;Fijo;Costo operativo;;6364.92
+155;2026-09-01;Seguros;Seguros;Seguro integral de comercio;Estructura;Fijo;Costo operativo;;124445.91
+156;2026-01-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;41613.14
+156;2026-02-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;43790.48
+156;2026-03-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;43790.48
+156;2026-04-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;52736.82
+156;2026-05-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;43790.48
+156;2026-06-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;65691.15
+156;2026-07-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;88197.58
+156;2026-08-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;114284.26
+156;2026-09-01;Seguros;Seguros;Seguro de accidentes personales;Flota;Fijo;Costo operativo;;125543.09
+157;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;33041.59
+157;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;33041.59
+157;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;33041.59
+157;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;33041.59
+157;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;42333.31
+157;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;45009.63
+157;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;45009.63
+157;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;44871.01
+157;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;43972.35
+158;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;45880.78
+158;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;45880.78
+158;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;45880.78
+158;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;45880.78
+158;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;44276.60
+158;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;46997.88
+158;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;46997.88
+158;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;46853.13
+158;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;45746.92
+159;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;73560.30
+159;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;73560.30
+159;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;73560.30
+159;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;73560.30
+159;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;98957.09
+159;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;103397.53
+159;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;103397.53
+159;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;103079.08
+159;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;55447.54
+160;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;76806.38
+160;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;76806.38
+160;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;76806.38
+160;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;76806.38
+160;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;81888.58
+160;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;95512.08
+160;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;95512.08
+160;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;95512.08
+160;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;109085.47
+161;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;30779.82
+161;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;48599.72
+161;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;48599.72
+161;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;49345.30
+161;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;52019.67
+161;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AJ258KV;53057.01
+162;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;32909.30
+162;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;32909.30
+162;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;32909.30
+162;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;32909.30
+162;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;38178.32
+162;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;40758.55
+162;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;40758.55
+162;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;40633.02
+162;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;62490.36
+163;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;68119.42
+163;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;68119.42
+163;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;68119.42
+163;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;68119.42
+163;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;96164.32
+163;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;100202.80
+163;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;100202.80
+163;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;99247.54
+163;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;79532.15
+164;2026-01-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;80226.37
+164;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;80226.37
+164;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;80226.37
+164;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;80226.37
+164;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;145861.69
+164;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;125832.44
+164;2026-07-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;125832.44
+164;2026-08-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;125444.90
+164;2026-09-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;76409.20
+165;2026-02-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;19629.88
+165;2026-03-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;20284.55
+165;2026-04-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;22312.95
+165;2026-05-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;24444.80
+165;2026-06-01;Seguros;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;2003.32
+166;2026-01-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;92499.17
+166;2026-02-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;93810.14
+166;2026-03-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;89769.14
+166;2026-04-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;84697.58
+166;2026-05-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;78362.71
+166;2026-06-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;162060.45
+166;2026-07-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;162060.45
+166;2026-08-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;183324.62
+166;2026-09-01;Servicios;Servicios;Electricidad – oficinas;Estructura;Fijo;Costo operativo;;177610.68
+167;2026-01-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;19070.40
+167;2026-02-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;15312.00
+167;2026-03-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;3480.00
+167;2026-04-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;3480.00
+167;2026-05-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;4524.00
+167;2026-06-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;4524.00
+167;2026-07-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;11136.00
+167;2026-08-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;11136.00
+167;2026-09-01;Servicios;Servicios;Agua – oficinas;Estructura;Fijo;Costo operativo;;5568.00
+168;2026-01-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;56956.05
+168;2026-02-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;92449.68
+168;2026-03-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;95682.60
+168;2026-04-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;99980.40
+168;2026-05-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;104873.28
+168;2026-06-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;110006.28
+168;2026-07-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;98429.40
+168;2026-08-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;117262.08
+168;2026-09-01;Servicios;Servicios;Internet;Estructura;Fijo;Costo operativo;;121953.12
+169;2026-01-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;24968.30
+169;2026-02-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;26092.34
+169;2026-03-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;27355.58
+169;2026-04-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;28671.02
+169;2026-05-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;29978.81
+169;2026-06-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;31208.99
+169;2026-07-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;31098.67
+169;2026-08-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;33468.55
+169;2026-09-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;34337.51
+170;2026-01-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;18478.77
+170;2026-02-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;19905.63
+170;2026-03-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;20601.58
+170;2026-04-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;22407.03
+170;2026-05-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;23190.71
+170;2026-06-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;23975.81
+170;2026-07-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;24476.93
+170;2026-08-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;24939.07
+170;2026-09-01;Servicios;Servicios;Telefonía móvil;Estructura;Fijo;Costo operativo;;23738.98
+171;2026-01-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;55750.96
+171;2026-02-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;55750.96
+171;2026-03-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;60768.55
+171;2026-04-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;60768.55
+171;2026-05-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;60768.55
+171;2026-06-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;66237.71
+171;2026-07-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;66237.71
+171;2026-08-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;66237.71
+171;2026-09-01;Servicios;Servicios;Alarma y monitoreo;Estructura;Fijo;Costo operativo;;70874.36
+172;2026-01-01;Servicios;Servicios;Electricidad – local 2;Estructura;Fijo;Costo operativo;;16008.00
+173;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;12608.23
+173;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;12608.23
+173;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;13869.05
+173;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;13869.05
+173;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;14701.19
+173;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;14701.19
+173;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;15436.26
+173;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;15436.26
+173;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AF327TQ;16208.07
+174;2026-02-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AF327TQ;12418.14
+174;2026-05-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AF327TQ;6525.18
+174;2026-06-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AF327TQ;1042.75
+175;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AF327TQ;50542.96
+175;2026-03-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AF327TQ;8352.00
+175;2026-05-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AF327TQ;5666.14
+177;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;14209.33
+177;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;14209.33
+177;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;15630.25
+177;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;15630.25
+177;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;16568.07
+177;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;16568.07
+177;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;17396.49
+177;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;17396.49
+177;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AE892LM;18266.31
+178;2026-02-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AE892LM;13850.40
+178;2026-06-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AE892LM;13057.19
+178;2026-07-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AE892LM;3132.00
+178;2026-08-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AE892LM;3082.16
+179;2026-01-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AE892LM;5302.13
+179;2026-04-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AE892LM;5643.42
+179;2026-07-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AE892LM;6163.08
+179;2026-09-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AE892LM;82487.02
+180;2026-05-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AE892LM;2723.68
+180;2026-07-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AE892LM;12723.60
+180;2026-09-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AE892LM;5637.60
+181;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;12608.23
+181;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;12608.23
+181;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;13869.05
+181;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;13869.05
+181;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;14701.19
+181;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;14701.19
+181;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;15436.26
+181;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;15436.26
+181;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AG145RN;16208.07
+182;2026-02-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AG145RN;5166.59
+182;2026-06-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AG145RN;9547.87
+182;2026-07-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AG145RN;81735.28
+182;2026-09-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AG145RN;45728.93
+183;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AG145RN;5387.04
+183;2026-04-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AG145RN;79090.91
+184;2026-01-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;AG145RN;6472.80
+185;2026-04-01;Otros gastos flota;Otros gastos de flota;Gastos de viaje;Flota;Variable;Costo operativo;AG145RN;22620.00
+186;2026-03-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AG145RN;10092.00
+186;2026-05-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AG145RN;8420.32
+186;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AG145RN;11093.59
+186;2026-07-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AG145RN;12699.79
+186;2026-09-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AG145RN;15403.87
+187;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;17211.43
+187;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;17211.43
+187;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;18932.57
+187;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;18932.57
+187;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;20068.53
+187;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;20068.53
+187;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;21071.96
+187;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;21071.96
+187;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AH603JB;22125.55
+188;2026-03-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AH603JB;17256.20
+188;2026-05-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;AH603JB;15576.67
+189;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AH603JB;5387.04
+189;2026-03-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AH603JB;11454.77
+189;2026-05-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AH603JB;5666.14
+189;2026-08-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AH603JB;6317.59
+189;2026-09-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AH603JB;134745.60
+190;2026-05-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AH603JB;19710.30
+190;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AH603JB;28060.95
+190;2026-07-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AH603JB;9735.95
+191;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AJ258KV;26514.12
+191;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AJ258KV;26514.12
+191;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AJ258KV;27839.83
+191;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AJ258KV;27839.83
+191;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;AJ258KV;29231.82
+192;2026-06-01;Otros gastos flota;Otros gastos de flota;Gastos de viaje;Flota;Variable;Costo operativo;AJ258KV;55680.00
+192;2026-07-01;Otros gastos flota;Otros gastos de flota;Gastos de viaje;Flota;Variable;Costo operativo;AJ258KV;13920.00
+192;2026-08-01;Otros gastos flota;Otros gastos de flota;Gastos de viaje;Flota;Variable;Costo operativo;AJ258KV;13920.00
+193;2026-05-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AJ258KV;5666.14
+193;2026-06-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AJ258KV;66300.54
+193;2026-07-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AJ258KV;18792.00
+193;2026-08-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;AJ258KV;6317.59
+194;2026-05-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AJ258KV;13849.83
+194;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;AJ258KV;6132.49
+195;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;13483.32
+195;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;13483.32
+195;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;14831.64
+195;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;14831.64
+195;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;15721.54
+195;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;15721.54
+195;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;16507.62
+195;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;16507.62
+195;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;KDP418;17333.01
+196;2026-01-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;KDP418;35697.29
+196;2026-03-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;KDP418;4052.89
+197;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;KDP418;50542.96
+197;2026-05-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;KDP418;5666.14
+198;2026-02-01;Otros gastos flota;Otros gastos de flota;Habilitación SENASA;Flota;Fijo;Costo operativo;KDP418;10440.00
+199;2026-05-01;Otros gastos flota;Otros gastos de flota;Gastos de viaje;Flota;Variable;Costo operativo;KDP418;5568.00
+200;2026-04-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;KDP418;41462.24
+200;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;KDP418;2653.67
+201;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;15610.33
+201;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;15610.33
+201;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;17171.36
+201;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;17171.36
+201;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;18201.65
+201;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;18201.65
+201;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;19111.73
+201;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;19111.73
+201;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;MHT527;20067.32
+202;2026-01-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;8722.13
+202;2026-03-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;21274.99
+202;2026-04-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;4094.89
+202;2026-05-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;6418.73
+202;2026-07-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;10353.72
+202;2026-09-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;MHT527;11274.05
+203;2026-01-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;MHT527;4524.00
+204;2026-09-01;Otros gastos flota;Otros gastos de flota;Accesorios y ferretería;Flota;Variable;Costo operativo;MHT527;16928.81
+205;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;MHT527;5387.04
+205;2026-03-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;MHT527;115396.80
+205;2026-08-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;MHT527;204218.89
+205;2026-09-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;MHT527;169283.31
+206;2026-04-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;MHT527;20184.00
+206;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;MHT527;1934.88
+206;2026-09-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;MHT527;7141.80
+207;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;14209.33
+207;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;14209.33
+207;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;15630.25
+207;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;15630.25
+207;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;16568.07
+207;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;16568.07
+207;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;17396.49
+207;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;17396.49
+207;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;PCT205;18266.31
+208;2026-01-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;12608.23
+208;2026-02-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;12608.23
+208;2026-03-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;13869.05
+208;2026-04-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;13869.05
+208;2026-05-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;14701.19
+208;2026-06-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;14701.19
+208;2026-07-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;15436.26
+208;2026-08-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;15436.26
+208;2026-09-01;Otros gastos flota;Otros gastos de flota;Rastreo satelital (GPS);Flota;Fijo;Costo operativo;OSN934;16208.07
+209;2026-02-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;OSN934;11849.25
+209;2026-05-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;OSN934;2444.53
+209;2026-06-01;Otros gastos flota;Otros gastos de flota;Lubricantes y refrigerantes;Flota;Variable;Costo operativo;OSN934;52343.80
+210;2026-02-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;OSN934;5387.04
+210;2026-05-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;OSN934;7082.50
+210;2026-07-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;OSN934;7704.02
+210;2026-08-01;Otros gastos flota;Otros gastos de flota;Documentación y habilitaciones;Flota;Fijo;Costo operativo;OSN934;165256.86
+211;2026-03-01;Otros gastos flota;Otros gastos de flota;Accesorios y ferretería;Flota;Variable;Costo operativo;OSN934;4524.00
+212;2026-08-01;Otros gastos flota;Otros gastos de flota;Accesorios y ferretería;Flota;Variable;Costo operativo;OSN934;6960.00
+213;2026-01-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;OSN934;24916.80
+213;2026-04-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;OSN934;6960.00
+213;2026-05-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;OSN934;2409.31
+213;2026-06-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;OSN934;12163.46
+213;2026-08-01;Otros gastos flota;Otros gastos de flota;Traslados a taller;Flota;Variable;Costo operativo;OSN934;31463.81
+214;2026-02-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;5916.00
+214;2026-04-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;15868.80
+214;2026-05-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;18861.60
+214;2026-06-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;22898.40
+214;2026-07-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;14198.40
+214;2026-08-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;22411.20
+214;2026-09-01;Otros gastos flota;Otros gastos de flota;Artículos de limpieza de unidades;Flota;Variable;Costo operativo;;44351.90
+215;2026-01-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;8195.47
+215;2026-02-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;7980.09
+215;2026-03-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;7729.85
+215;2026-04-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;7757.65
+215;2026-05-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;7841.07
+215;2026-06-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;8313.75
+215;2026-07-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;8564.00
+215;2026-08-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;8536.20
+216;2026-01-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;52022.73
+216;2026-02-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;52022.73
+216;2026-03-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;55665.04
+216;2026-04-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;55665.04
+216;2026-05-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;59006.25
+217;2026-03-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;27840.00
+217;2026-04-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;27840.00
+217;2026-05-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;27840.00
+217;2026-06-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;27840.00
+217;2026-09-01;Otros gastos flota;Otros gastos de flota;Software de ruteo y rastreo;Flota;Fijo;Costo operativo;;27840.00
+218;2026-02-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;76664.11
+218;2026-03-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;271186.91
+218;2026-04-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;73080.00
+218;2026-05-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;832307.12
+218;2026-07-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;104941.80
+218;2026-08-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;67050.68
+218;2026-09-01;Otros gastos flota;Otros gastos de flota;Indumentaria y elementos de seguridad;Flota;Fijo;Costo operativo;;299280.00
+219;2026-06-01;Otros gastos flota;Otros gastos de flota;Insumos de embalaje;Flota;Variable;Costo operativo;;21015.72
+220;2026-01-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;483059.50
+220;2026-02-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;592055.69
+220;2026-03-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;523073.06
+220;2026-04-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;543256.81
+220;2026-05-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;643840.72
+220;2026-06-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;549738.47
+220;2026-07-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;632097.22
+220;2026-08-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;638226.94
+220;2026-09-01;Otros gastos flota;Otros gastos de cámara;Electricidad de cámaras;Cámara;Variable;Costo operativo;;692215.58
+221;2026-01-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;211584.00
+221;2026-02-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;204624.00
+221;2026-03-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;198313.37
+221;2026-04-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;194859.12
+221;2026-05-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;194880.00
+221;2026-06-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;224721.00
+221;2026-07-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;238971.60
+221;2026-08-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;246801.60
+221;2026-09-01;Otros gastos flota;Otros gastos de cámara;Software de gestión de cámara;Cámara;Fijo;Costo operativo;;249495.12
+222;2026-02-01;Otros gastos flota;Otros gastos de cámara;Ferretería e insumos de cámara;Cámara;Fijo;Costo operativo;;3480.00
+223;2026-06-01;Otros gastos flota;Otros gastos de cámara;Ferretería e insumos de cámara;Cámara;Fijo;Costo operativo;;4176.00
+224;2026-06-01;Otros gastos flota;Otros gastos de cámara;Indumentaria de frío;Cámara;Fijo;Costo operativo;;41989.68
+225;2026-08-01;Otros gastos flota;Otros gastos de cámara;Ferretería e insumos de cámara;Cámara;Fijo;Costo operativo;;4176.00
+226;2026-04-01;Otros gastos flota;Otros gastos de cámara;Insumos de embalaje;Cámara;Variable;Costo operativo;;63513.76
+227;2026-04-01;Otros gastos flota;Otros gastos de cámara;Recolección de residuos;Cámara;Fijo;Costo operativo;;6960.00
+228;2026-09-01;Otros gastos flota;Otros gastos de cámara;Telefonía de cámara;Cámara;Fijo;Costo operativo;;5568.00
+229;2026-09-01;Otros gastos flota;Otros gastos de cámara;Ferretería e insumos de cámara;Cámara;Fijo;Costo operativo;;17748.00
+230;2026-03-01;Otros gastos flota;Otros gastos de cámara;Artículos de limpieza de cámara;Cámara;Fijo;Costo operativo;;5289.60
+230;2026-04-01;Otros gastos flota;Otros gastos de cámara;Artículos de limpieza de cámara;Cámara;Fijo;Costo operativo;;4872.00
+231;2026-01-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21271.09
+231;2026-02-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;19965.21
+231;2026-03-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;19339.13
+231;2026-04-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;19408.69
+231;2026-05-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;19617.39
+231;2026-06-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;20799.99
+231;2026-07-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21426.08
+231;2026-08-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21356.52
+231;2026-09-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21426.08
+232;2026-07-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21436.80
+232;2026-08-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21367.20
+233;2026-07-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;21822.66
+233;2026-08-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;9444.30
+233;2026-09-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;9432.19
+234;2026-08-01;Otros gastos admin;Gastos de administración;Suscripciones de software;Estructura;Fijo;Costo operativo;;30982.44
+235;2026-08-01;Otros gastos admin;Gastos de administración;Cuota de cámara empresaria;Estructura;Fijo;Costo operativo;;417600.00
+236;2026-01-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;28814.40
+236;2026-02-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;38419.20
+236;2026-03-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;19209.60
+236;2026-04-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;54984.00
+236;2026-05-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;30206.40
+236;2026-07-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;22778.18
+236;2026-08-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;22778.18
+236;2026-09-01;Otros gastos admin;Gastos de administración;Agua envasada;Estructura;Fijo;Costo operativo;;22778.18
+237;2026-01-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;28605.60
+237;2026-02-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;13850.40
+237;2026-03-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;60621.60
+237;2026-04-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;38210.40
+237;2026-05-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;20323.20
+237;2026-06-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;14268.00
+237;2026-07-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;22341.60
+237;2026-08-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;29997.60
+237;2026-09-01;Otros gastos admin;Gastos de administración;Suministros de oficina;Estructura;Fijo;Costo operativo;;47745.60
+238;2026-08-01;Otros gastos admin;Gastos de administración;Reparaciones y cerrajería;Estructura;Fijo;Costo operativo;;20880.00
+239;2026-01-01;Otros gastos admin;Gastos de administración;Reparaciones y cerrajería;Estructura;Fijo;Costo operativo;;10440.00
+239;2026-04-01;Otros gastos admin;Gastos de administración;Reparaciones y cerrajería;Estructura;Fijo;Costo operativo;;13920.00
+239;2026-07-01;Otros gastos admin;Gastos de administración;Reparaciones y cerrajería;Estructura;Fijo;Costo operativo;;27840.00
+240;2026-01-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;13513.90
+240;2026-05-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;154535.45
+240;2026-06-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;84565.02
+240;2026-07-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;106748.46
+240;2026-08-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;355987.89
+240;2026-09-01;Otros gastos admin;Gastos de administración;Marketing y publicidad;Estructura;Fijo;Costo operativo;;245721.27
+241;2026-01-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;115380.69
+241;2026-02-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;74293.68
+241;2026-03-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;139947.76
+241;2026-08-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;125711.41
+241;2026-09-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;178331.31
+242;2026-01-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;35008.80
+242;2026-02-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;20462.40
+242;2026-03-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;31320.00
+242;2026-04-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;63859.36
+242;2026-05-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;18253.59
+242;2026-06-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;116265.95
+242;2026-07-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;543384.83
+242;2026-08-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;16008.00
+242;2026-09-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;73044.36
+243;2026-01-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;11832.00
+243;2026-07-01;Otros gastos admin;Gastos de administración;Reuniones, eventos y obsequios;Estructura;Fijo;Costo operativo;;43152.00
+244;2026-03-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;20632.66
+244;2026-04-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;8402.11
+245;2026-04-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;5032.92
+246;2026-06-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;16843.20
+246;2026-07-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;16843.20
+246;2026-08-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;9744.00
+247;2026-06-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;1044.00
+248;2026-06-01;Otros gastos admin;Cargas sociales;Obra social adicional de personal;Estructura;Fijo;Costo operativo;;26516.31
+248;2026-08-01;Otros gastos admin;Cargas sociales;Obra social adicional de personal;Estructura;Fijo;Costo operativo;;69063.61
+248;2026-09-01;Otros gastos admin;Cargas sociales;Obra social adicional de personal;Estructura;Fijo;Costo operativo;;61230.57
+249;2026-07-01;Otros gastos admin;Gastos de administración;Gastos varios de oficina;Estructura;Fijo;Costo operativo;;6960.00
+250;2026-08-01;Otros gastos admin;Sueldos;Pagos adicionales a choferes;Estructura;Fijo;Costo operativo;;208800.00
+250;2026-09-01;Otros gastos admin;Sueldos;Pagos adicionales a choferes;Estructura;Fijo;Costo operativo;;243600.00
+251;2026-01-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;122249.66
+251;2026-02-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;79361.12
+251;2026-03-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;81902.22
+251;2026-04-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;44172.65
+251;2026-05-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;59268.24
+251;2026-06-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;120918.26
+251;2026-07-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;116486.36
+251;2026-08-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;116015.52
+251;2026-09-01;Otros gastos admin;Retiros de socios;Combustible socio B;Estructura;Fijo;Retiro de socios;;147872.95
+252;2026-01-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;1879200.00
+252;2026-02-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;1879200.00
+252;2026-03-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;1879200.00
+252;2026-04-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;2018400.00
+252;2026-05-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;2018400.00
+252;2026-06-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;2018400.00
+252;2026-07-01;Socios;Retiros de socios;Retiro socio A;Estructura;Fijo;Retiro de socios;;2018400.00
+253;2026-01-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2296800.00
+253;2026-02-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2296800.00
+253;2026-03-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2296800.00
+253;2026-04-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+253;2026-05-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+253;2026-06-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+253;2026-07-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+253;2026-08-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+253;2026-09-01;Socios;Retiros de socios;Retiro socio B;Estructura;Fijo;Retiro de socios;;2575200.00
+254;2026-01-01;Socios;Retiros de socios;Retiro socio B – vacaciones;Estructura;Fijo;Retiro de socios;;640320.00
+254;2026-02-01;Socios;Retiros de socios;Retiro socio B – vacaciones;Estructura;Fijo;Retiro de socios;;334080.00
+255;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;328442.40
+255;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;436183.20
+255;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;508080.00
+255;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;542880.00
+255;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;473280.00
+255;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;314592.00
+255;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;183744.00
+255;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AF327TQ;61248.00
+256;2026-01-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;12632.40
+256;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;50835.84
+256;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;52896.00
+256;2026-04-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;30624.00
+256;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;32016.00
+256;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;31494.00
+256;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AF327TQ;26030.40
+257;2026-03-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AF327TQ;27840.00
+257;2026-04-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AF327TQ;27840.00
+257;2026-05-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AF327TQ;55680.00
+257;2026-07-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AF327TQ;30624.00
+258;2026-02-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;31320.00
+258;2026-03-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;20880.00
+258;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;41760.00
+258;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;31320.00
+258;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;20880.00
+258;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AF327TQ;10440.00
+259;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;176853.60
+259;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;134049.60
+259;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;278400.00
+259;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;167040.00
+259;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;139200.00
+259;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;272832.00
+259;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;275616.00
+259;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;91872.00
+259;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AE892LM;153120.00
+260;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;20984.40
+260;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;15312.00
+260;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;8352.00
+260;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;6960.00
+260;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;9187.20
+260;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;10213.80
+260;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AE892LM;7656.00
+261;2026-03-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AE892LM;55680.00
+261;2026-06-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AE892LM;27840.00
+262;2026-03-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AE892LM;24916.80
+263;2026-01-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;10440.00
+263;2026-02-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;10440.00
+263;2026-03-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;20880.00
+263;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;10440.00
+263;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;10440.00
+263;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;24360.00
+263;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;20880.00
+263;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AE892LM;20880.00
+264;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;791630.40
+264;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;807151.20
+264;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;77903.28
+264;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;800239.92
+264;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;714123.84
+264;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;652903.68
+264;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;735393.60
+264;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;837531.60
+264;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AG145RN;571972.80
+265;2026-01-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;227383.20
+265;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;204780.60
+265;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;27822.60
+265;2026-04-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;112094.28
+265;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;76048.44
+265;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;18548.40
+265;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;20427.60
+265;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AG145RN;30641.40
+266;2026-01-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;463466.40
+266;2026-02-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;477421.20
+266;2026-03-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;49833.60
+266;2026-04-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;548169.60
+266;2026-05-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;405072.00
+266;2026-06-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;468756.00
+266;2026-07-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;441960.00
+266;2026-08-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;469382.40
+266;2026-09-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;AG145RN;380155.20
+267;2026-01-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;33930.00
+267;2026-02-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;44074.20
+267;2026-03-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;6229.20
+267;2026-04-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;37375.20
+267;2026-05-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;43604.40
+267;2026-06-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;24916.80
+267;2026-08-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;13711.20
+267;2026-09-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;AG145RN;16704.00
+268;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;83520.00
+268;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;62640.00
+268;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;41760.00
+268;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;41760.00
+268;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;62640.00
+268;2026-09-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AG145RN;41760.00
+269;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;581090.40
+269;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;556312.80
+269;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;709920.00
+269;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;669900.00
+269;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;675120.00
+269;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;589512.00
+269;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;598560.00
+269;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;520608.00
+269;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AH603JB;643104.00
+270;2026-01-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;37897.20
+270;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;50811.48
+270;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;109620.00
+270;2026-04-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;26622.00
+270;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;45936.00
+270;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;27039.60
+270;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;43430.40
+270;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;22968.00
+270;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AH603JB;22968.00
+271;2026-03-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;111360.00
+271;2026-04-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;52756.80
+271;2026-05-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;27840.00
+271;2026-06-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;27840.00
+271;2026-07-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;40837.80
+271;2026-08-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;30624.00
+271;2026-09-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AH603JB;30624.00
+272;2026-01-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;5220.00
+272;2026-02-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;31320.00
+272;2026-03-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;10440.00
+272;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;20880.00
+272;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;20880.00
+272;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;20880.00
+272;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;20880.00
+272;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AH603JB;31320.00
+273;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AJ258KV;27840.00
+273;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AJ258KV;448920.00
+273;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AJ258KV;639902.40
+273;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AJ258KV;643104.00
+273;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;AJ258KV;581856.00
+274;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AJ258KV;6960.00
+274;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AJ258KV;29614.80
+274;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AJ258KV;15312.00
+274;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;AJ258KV;45936.00
+275;2026-07-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AJ258KV;91872.00
+275;2026-08-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AJ258KV;122496.00
+275;2026-09-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;AJ258KV;119294.40
+276;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AJ258KV;20880.00
+276;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AJ258KV;10440.00
+276;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AJ258KV;31320.00
+276;2026-09-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;AJ258KV;10440.00
+277;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;151588.80
+277;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;313478.40
+277;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;120616.80
+277;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;83520.00
+277;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;55680.00
+277;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;KDP418;40020.00
+278;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;KDP418;44213.40
+278;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;KDP418;27840.00
+279;2026-01-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;KDP418;10440.00
+279;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;KDP418;20880.00
+279;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;KDP418;10440.00
+279;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;KDP418;13920.00
+280;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;564247.20
+280;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;111290.40
+280;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;519372.60
+280;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;559932.00
+280;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;284594.40
+280;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;470078.40
+280;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;395119.20
+280;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;340831.20
+280;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;MHT527;913917.60
+281;2026-01-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;42108.00
+281;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;34323.24
+281;2026-04-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;22258.08
+281;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;37096.80
+281;2026-06-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;51935.52
+281;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;30641.40
+281;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;22968.00
+281;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;MHT527;20427.60
+282;2026-01-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;113100.00
+282;2026-02-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;49833.60
+282;2026-03-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;99667.20
+282;2026-04-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;174417.60
+282;2026-05-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;74750.40
+282;2026-06-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;82545.60
+282;2026-07-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;54844.80
+282;2026-08-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;27422.40
+282;2026-09-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;MHT527;88670.40
+283;2026-04-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;MHT527;18687.60
+283;2026-05-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;MHT527;6229.20
+284;2026-06-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;MHT527;37096.80
+285;2026-03-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;41760.00
+285;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;62640.00
+285;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;41760.00
+285;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;62640.00
+285;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;20880.00
+285;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;41760.00
+285;2026-09-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;MHT527;20880.00
+286;2026-01-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;437923.20
+286;2026-02-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;70783.20
+286;2026-03-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;881049.00
+286;2026-04-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;818015.76
+286;2026-05-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;841046.40
+286;2026-06-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;484242.00
+286;2026-07-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;585962.40
+286;2026-08-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;561741.60
+286;2026-09-01;Sueldos;Sueldos;Sueldo chofer;Flota;Fijo;Costo operativo;OSN934;831093.60
+287;2026-01-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;84216.00
+287;2026-02-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;18548.40
+287;2026-03-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;142822.68
+287;2026-04-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;53264.88
+287;2026-05-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;66774.24
+287;2026-07-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;10213.80
+287;2026-08-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;61282.80
+287;2026-09-01;Sueldos;Sueldos;Adicionales chofer;Flota;Variable;Costo operativo;OSN934;10213.80
+288;2026-01-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;226200.00
+288;2026-02-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;47536.80
+288;2026-03-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;641607.60
+288;2026-04-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;398668.80
+288;2026-05-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;460682.40
+288;2026-06-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;205737.60
+288;2026-07-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;246801.60
+288;2026-08-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;219379.20
+288;2026-09-01;Sueldos;Sueldos;Sueldo ayudante;Flota;Fijo;Costo operativo;OSN934;502790.40
+289;2026-01-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;33930.00
+289;2026-03-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;26162.64
+289;2026-04-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;31006.80
+289;2026-05-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;31320.00
+289;2026-07-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;6855.60
+289;2026-08-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;13711.20
+289;2026-09-01;Sueldos;Sueldos;Adicionales ayudante;Flota;Variable;Costo operativo;OSN934;59925.60
+290;2026-06-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;OSN934;37096.80
+290;2026-08-01;Sueldos;Sueldos;Días de prueba de choferes nuevos;Flota;Variable;Costo operativo;OSN934;40855.20
+291;2026-01-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;20880.00
+291;2026-02-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;20880.00
+291;2026-03-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;41760.00
+291;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;62640.00
+291;2026-05-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;62640.00
+291;2026-06-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;20880.00
+291;2026-07-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;41760.00
+291;2026-08-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;62640.00
+291;2026-09-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;OSN934;20880.00
+292;2026-01-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;469800.00
+292;2026-02-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;425256.00
+292;2026-03-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;567414.00
+292;2026-04-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;447597.60
+292;2026-05-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;904800.00
+292;2026-06-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;677949.94
+292;2026-07-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;1148954.71
+292;2026-08-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;974400.00
+292;2026-09-01;Sueldos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;904800.00
+293;2026-06-01;Sueldos;Sueldos;Adicionales personal de cámara;Cámara;Fijo;Costo operativo;;24916.80
+294;2026-02-01;Sueldos;Sueldos;Vacaciones personal de cámara;Cámara;Fijo;Costo operativo;;129108.00
+295;2026-03-01;Sueldos;Sueldos;Liquidación final personal de cámara;Cámara;Fijo;Costo operativo;;140313.60
+296;2026-01-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;850827.12
+296;2026-02-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1109774.52
+296;2026-03-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;83520.00
+296;2026-04-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1252800.00
+296;2026-05-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1252800.00
+296;2026-06-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1270536.17
+296;2026-07-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1371890.47
+296;2026-08-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1341442.56
+296;2026-09-01;Sueldos;Sueldos;Sueldo coordinador de flota;Flota;Fijo;Costo operativo;;1457215.20
+297;2026-01-01;Sueldos;Sueldos;Vacaciones coordinador de flota;Flota;Fijo;Costo operativo;;310736.86
+298;2026-06-01;Sueldos;Sueldos;Aguinaldo coordinador de flota;Flota;Fijo;Costo operativo;;167457.60
+299;2026-04-01;Sueldos;Sueldos;Sueldo mantenimiento de flota;Flota;Fijo;Costo operativo;;37096.80
+299;2026-05-01;Sueldos;Sueldos;Sueldo mantenimiento de flota;Flota;Fijo;Costo operativo;;64936.80
+300;2026-01-01;Sueldos;Sueldos;Vacaciones chofer;Flota;Fijo;Costo operativo;;334386.24
+300;2026-02-01;Sueldos;Sueldos;Vacaciones chofer;Flota;Fijo;Costo operativo;;636352.80
+300;2026-07-01;Sueldos;Sueldos;Vacaciones chofer;Flota;Fijo;Costo operativo;;240189.60
+301;2026-01-01;Sueldos;Sueldos;Vacaciones ayudante;Flota;Fijo;Costo operativo;;453444.00
+301;2026-02-01;Sueldos;Sueldos;Vacaciones ayudante;Flota;Fijo;Costo operativo;;190077.60
+301;2026-06-01;Sueldos;Sueldos;Vacaciones ayudante;Flota;Fijo;Costo operativo;;515457.60
+302;2026-06-01;Sueldos;Sueldos;Aguinaldo chofer;Flota;Fijo;Costo operativo;;2425461.98
+303;2026-06-01;Sueldos;Sueldos;Aguinaldo ayudante;Flota;Fijo;Costo operativo;;523113.60
+304;2026-04-01;Sueldos;Sueldos;Lavado de unidades;Flota;Variable;Costo operativo;;10440.00
+305;2026-07-01;Sueldos;Sueldos;Licencias;Flota;Fijo;Costo operativo;;264340.80
+306;2026-03-01;Sueldos;Sueldos;Liquidación final coordinador de flota;Flota;Fijo;Costo operativo;;1473368.39
+307;2026-07-01;Sueldos;Sueldos;Liquidación final ayudante;Flota;Fijo;Costo operativo;;496039.20
+308;2026-01-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1741849.37
+308;2026-02-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1701242.34
+308;2026-03-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2256074.73
+308;2026-04-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2351088.00
+308;2026-05-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2351088.00
+308;2026-06-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2441568.00
+308;2026-07-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2538729.60
+308;2026-08-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2538729.60
+308;2026-09-01;Sueldos;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2591625.60
+309;2026-01-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;10440.00
+309;2026-02-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;69600.00
+309;2026-04-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;10440.00
+309;2026-05-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;27840.00
+309;2026-08-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;34800.00
+309;2026-09-01;Sueldos;Sueldos;Sueldo personal de mantenimiento;Estructura;Fijo;Costo operativo;;175392.00
+310;2026-01-01;Sueldos;Sueldos;Vacaciones personal administrativo;Estructura;Fijo;Costo operativo;;604373.61
+310;2026-02-01;Sueldos;Sueldos;Vacaciones personal administrativo;Estructura;Fijo;Costo operativo;;653103.31
+311;2026-06-01;Sueldos;Sueldos;Aguinaldo personal administrativo;Estructura;Fijo;Costo operativo;;1249514.88

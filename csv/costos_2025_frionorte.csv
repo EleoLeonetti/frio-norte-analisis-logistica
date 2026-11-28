@@ -1,0 +1,1057 @@
+﻿id_origen;periodo;hoja;rubro;concepto;area;tipo_costo;clasificacion;patente;importe
+1;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;300069.16
+2;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;34330.81
+3;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;151025.35
+4;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;20864.67
+5;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;246759.38
+6;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;41127.34
+7;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;223784.21
+8;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;42126.53
+9;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;522382.17
+10;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;171836.58
+11;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;278400.00
+12;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;180960.00
+13;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;8628.10
+14;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;17121.12
+15;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;89904.81
+16;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;2013.23
+17;2025-01-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AE892LM;314592.00
+18;2025-01-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AB614PX;10161.60
+19;2025-01-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AD537WG;6960.00
+20;2025-01-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AE892LM;3480.00
+21;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;54110.94
+22;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;55416.89
+23;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;48860.16
+24;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;54393.37
+25;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;78022.57
+26;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;31089.71
+27;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;441960.00
+28;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;449964.00
+29;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;228636.00
+30;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;387324.00
+31;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1038084.00
+32;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;20253.23
+33;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;8332.99
+34;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;10003.67
+35;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;24114.37
+36;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;12230.59
+37;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;8911.35
+38;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+39;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+40;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+41;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+42;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+43;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;NBR862;74479.43
+44;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;NBR862;8507.93
+45;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;NBR862;80040.00
+46;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;16008.00
+47;2025-01-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;NBR862;215760.00
+48;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;30925.64
+49;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;72384.00
+50;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;9391.18
+51;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;412086.71
+52;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;160351.26
+53;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;167040.00
+54;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;219729.19
+55;2025-01-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;MHT527;176588.43
+56;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;85164.31
+57;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;950736.00
+58;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;20237.75
+59;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;74046.13
+60;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;9966.45
+61;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;PCT205;55680.00
+62;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;PCT205;71900.98
+63;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;14863.96
+64;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;107392.80
+65;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;17154.37
+66;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+67;2025-01-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;442941.43
+68;2025-01-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;117787.14
+69;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;41760.00
+70;2025-01-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;44290.91
+71;2025-01-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;101758.00
+72;2025-01-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;867438.72
+73;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;14077.77
+74;2025-01-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+75;2025-01-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1904266.96
+76;2025-01-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;66741.93
+77;2025-01-01;Costos Directos;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;17400.00
+78;2025-01-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;23563.33
+79;2025-01-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;450323.62
+80;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;285409.80
+81;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;32989.45
+82;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;14380.17
+83;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;59330.87
+84;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;501120.00
+85;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;9954.65
+86;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+87;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;280171.39
+88;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;65674.16
+89;2025-02-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;10440.00
+90;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;12654.55
+91;2025-02-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AD537WG;51480.99
+92;2025-02-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AD537WG;10123.63
+93;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;62215.13
+94;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;508080.00
+95;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;8832.96
+96;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+97;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;208853.60
+98;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;26937.45
+99;2025-02-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;247080.00
+100;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;58941.49
+101;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;55917.61
+102;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;302760.00
+103;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;8832.96
+104;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+105;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;89922.36
+106;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;15676.62
+107;2025-02-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;452400.00
+108;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;30485.96
+109;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;55925.67
+110;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;62640.00
+111;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;9954.65
+112;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+113;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;493590.31
+114;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;190226.15
+115;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;85820.62
+116;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1187028.00
+117;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;21708.96
+118;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+119;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;33466.67
+120;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;9446.03
+121;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;NBR862;11026.35
+122;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;NBR862;1699.18
+123;2025-02-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;NBR862;62640.00
+124;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;31061.16
+125;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;31359.82
+126;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;20880.00
+127;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;9954.65
+128;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;322407.73
+129;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;143352.29
+130;2025-02-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;82832.67
+131;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;91267.43
+132;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;859420.80
+133;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;10936.15
+134;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;149581.96
+135;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;26148.34
+136;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;15005.80
+137;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;214020.00
+138;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;9954.65
+139;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+140;2025-02-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;477515.88
+141;2025-02-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;180683.01
+142;2025-02-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;108781.92
+143;2025-02-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;1176059.04
+144;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;14261.76
+145;2025-02-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+146;2025-02-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1250460.57
+147;2025-02-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;343949.36
+148;2025-02-01;Costos Directos;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;1325880.00
+149;2025-02-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;24112.47
+150;2025-02-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;451326.77
+151;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AB614PX;382800.00
+152;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;110238.35
+153;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;65855.25
+154;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;9954.65
+155;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+156;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;284745.87
+157;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;55167.15
+158;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;105792.00
+159;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;46016.53
+160;2025-03-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AD537WG;132806.49
+161;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;68592.88
+162;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;553320.00
+163;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;17532.96
+164;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+165;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;28805.84
+166;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;486.57
+167;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;13920.00
+168;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;349610.58
+169;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;65240.20
+170;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;41760.00
+171;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;8832.96
+172;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+173;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;222336.04
+174;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;35026.84
+175;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;532440.00
+176;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;423870.70
+177;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;61576.95
+178;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;381060.00
+179;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;9954.65
+180;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+181;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;596594.03
+182;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;230301.15
+183;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;172015.54
+184;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;90973.42
+185;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1357478.40
+186;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;86305.29
+187;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+188;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;9446.03
+189;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;NBR862;179869.87
+190;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;NBR862;22556.45
+191;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;NBR862;78648.00
+192;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;32786.77
+193;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;37951.84
+194;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;219240.00
+195;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;12042.65
+196;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;375579.49
+197;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;99136.60
+198;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;299280.00
+199;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;410254.19
+200;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;99023.46
+201;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;983587.20
+202;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;10936.15
+203;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;195615.09
+204;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;31079.80
+205;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;PCT205;139200.00
+206;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;PCT205;203623.28
+207;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;19114.82
+208;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;354960.00
+209;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;9954.65
+210;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+211;2025-03-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;351521.58
+212;2025-03-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;117282.33
+213;2025-03-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;90480.00
+214;2025-03-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;403680.00
+215;2025-03-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;115130.60
+216;2025-03-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;904243.20
+217;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;8832.96
+218;2025-03-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+219;2025-03-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1705050.53
+220;2025-03-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;72865.49
+221;2025-03-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;19572.24
+222;2025-03-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;450754.90
+223;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;4642.29
+224;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;1208.58
+225;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AB614PX;125280.00
+226;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;179243.00
+227;2025-04-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AB614PX;13920.00
+228;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;67915.86
+229;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;20880.00
+230;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;11635.58
+231;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+232;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;246047.30
+233;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;74487.74
+234;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;115536.00
+235;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;217105.98
+236;2025-04-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AD537WG;153120.00
+237;2025-04-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AD537WG;134057.56
+238;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;71028.13
+239;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;515527.20
+240;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;13172.21
+241;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+242;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;185569.64
+243;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;30866.83
+244;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;466320.00
+245;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;10353.72
+246;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;66584.35
+247;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;297540.00
+248;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;9274.61
+249;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+250;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;296418.78
+251;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;32204.83
+252;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;34800.00
+253;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;327120.00
+254;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;63275.65
+255;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;511560.00
+256;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;10452.38
+257;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+258;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;497182.79
+259;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;290033.99
+260;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;99978.47
+261;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1334092.80
+262;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;9274.61
+263;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+264;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;29687.35
+265;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;696.00
+266;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;66348.29
+267;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+268;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;70053.27
+269;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;5820.21
+270;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;69600.00
+271;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;59418.84
+272;2025-04-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;KDP418;2784.00
+273;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;39877.11
+274;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;93960.00
+275;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;18943.47
+276;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;3555.17
+277;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;NBR862;121792.51
+278;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;NBR862;30466.20
+279;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;NBR862;76560.00
+280;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;56473.79
+281;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;41938.94
+282;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;193140.00
+283;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;23797.17
+284;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;NBR862;18029.18
+285;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;430891.87
+286;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;176628.91
+287;2025-04-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;174000.00
+288;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;388783.80
+289;2025-04-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;MHT527;5220.00
+290;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;105092.85
+291;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;1132948.80
+292;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;32180.95
+293;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;193664.87
+294;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;56020.07
+295;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;21313.25
+296;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;358440.00
+297;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;10452.38
+298;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+299;2025-04-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;318999.12
+300;2025-04-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;94087.31
+301;2025-04-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;791986.08
+302;2025-04-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;OSN934;1392.00
+303;2025-04-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;128038.97
+304;2025-04-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;778239.36
+305;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;17262.59
+306;2025-04-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+307;2025-04-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1504356.32
+308;2025-04-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;232858.37
+309;2025-04-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;50877.60
+310;2025-04-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;364318.80
+311;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;64691.95
+312;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;10452.38
+313;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+314;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;244267.90
+315;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;43927.56
+316;2025-05-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;174000.00
+317;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;332181.82
+318;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;70975.57
+319;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;443178.00
+320;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;39724.61
+321;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+322;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;158686.03
+323;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;26623.61
+324;2025-05-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;115536.00
+325;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;30025.79
+326;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;66425.97
+327;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;288492.00
+328;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;9274.61
+329;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+330;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;259871.87
+331;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;27294.49
+332;2025-05-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;83520.00
+333;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;120908.43
+334;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;63077.12
+335;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;455706.00
+336;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;15629.24
+337;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+338;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;378479.59
+339;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;292860.49
+340;2025-05-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;194880.00
+341;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;271579.20
+342;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;103383.48
+343;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1066533.00
+344;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;11710.61
+345;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+346;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;25948.17
+347;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;8678.10
+348;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;66345.50
+349;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+350;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;26707.31
+351;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;2140.92
+352;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;39898.66
+353;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;58464.00
+354;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;9918.33
+355;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;NBR862;35586.74
+356;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;NBR862;3114.06
+357;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;42479.56
+358;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;43848.00
+359;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;10452.38
+360;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;487646.53
+361;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;192454.36
+362;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;345670.58
+363;2025-05-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;MHT527;306495.43
+364;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;107353.23
+365;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;1139874.00
+366;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;11482.96
+367;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;180126.57
+368;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;31955.23
+369;2025-05-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;PCT205;21944.15
+370;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;22304.82
+371;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;254736.00
+372;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;10452.38
+373;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+374;2025-05-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;550199.31
+375;2025-05-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;245350.99
+376;2025-05-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;1600800.00
+377;2025-05-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;OSN934;4176.00
+378;2025-05-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;128154.42
+379;2025-05-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;1444321.80
+380;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;9274.61
+381;2025-05-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+382;2025-05-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1645660.16
+383;2025-05-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;943827.71
+384;2025-05-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;459360.00
+385;2025-05-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;449098.41
+386;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;62638.54
+387;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;11184.04
+388;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+389;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;148095.22
+390;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;49465.21
+391;2025-06-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;202188.00
+392;2025-06-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;48604.96
+393;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;69843.45
+394;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;325188.60
+395;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;32663.54
+396;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+397;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;88921.08
+398;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;30022.29
+399;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;65077.56
+400;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;270256.80
+401;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;9923.83
+402;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+403;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;229889.73
+404;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;35813.61
+405;2025-06-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;31320.00
+406;2025-06-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;34512.38
+407;2025-06-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AE892LM;208304.02
+408;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;61776.72
+409;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;538599.60
+410;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;15766.51
+411;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+412;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;454487.43
+413;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;412159.66
+414;2025-06-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;119930.58
+415;2025-06-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AG145RN;119930.54
+416;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;101546.15
+417;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1431243.96
+418;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;27755.35
+419;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+420;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;17159.62
+421;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;70350.98
+422;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;21715.18
+423;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+424;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;24998.71
+425;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;486.57
+426;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;38803.44
+427;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;22968.00
+428;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;10612.61
+429;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;37193.78
+430;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;11184.04
+431;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;489108.70
+432;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;220147.12
+433;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;109300.30
+434;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;1385492.40
+435;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;16869.22
+436;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;129727.75
+437;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;30356.45
+438;2025-06-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;PCT205;1392.00
+439;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;21004.42
+440;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;350836.20
+441;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;11184.04
+442;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+443;2025-06-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;227289.52
+444;2025-06-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;77975.57
+445;2025-06-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;753768.00
+446;2025-06-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;OSN934;661200.00
+447;2025-06-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;132366.81
+448;2025-06-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;529168.80
+449;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;9923.83
+450;2025-06-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+451;2025-06-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;5470857.75
+452;2025-06-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;105281.76
+453;2025-06-01;Costos Directos;Mantenimiento;Mano de obra de cámaras;Cámara;Variable;Costo operativo;;278400.00
+454;2025-06-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;5131.89
+455;2025-06-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;438480.00
+456;2025-06-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;497163.08
+457;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;21471.26
+458;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;1557.03
+459;2025-07-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AB614PX;20880.00
+460;2025-07-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;32786.78
+461;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;61979.75
+462;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;58951.20
+463;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;15894.57
+464;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+465;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;207496.20
+466;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;39811.50
+467;2025-07-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;220764.30
+468;2025-07-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;68737.19
+469;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;70453.61
+470;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;366339.60
+471;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;17976.73
+472;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+473;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;124938.17
+474;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;18634.77
+475;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;66182.32
+476;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;332653.20
+477;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;9923.83
+478;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+479;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;257638.10
+480;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;45712.44
+481;2025-07-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;31320.00
+482;2025-07-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;17831.40
+483;2025-07-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AE892LM;34138.51
+484;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;61484.07
+485;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;595828.20
+486;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;21223.54
+487;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+488;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;597860.77
+489;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;375676.69
+490;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;101961.79
+491;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1870496.52
+492;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;26717.27
+493;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+494;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;31192.01
+495;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;70350.98
+496;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;13546.97
+497;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+498;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;38803.44
+499;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;10612.61
+500;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;3582.31
+501;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;37351.02
+502;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;20605.10
+503;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;NBR862;18056.33
+504;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;441100.18
+505;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;232618.07
+506;2025-07-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;368880.00
+507;2025-07-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;229795.04
+508;2025-07-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;MHT527;45936.00
+509;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;110875.86
+510;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;1244997.84
+511;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;15770.52
+512;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;PCT205;93128.47
+513;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;PCT205;14873.73
+514;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;21202.97
+515;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;PCT205;176853.60
+516;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;22345.10
+517;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+518;2025-07-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;204906.15
+519;2025-07-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;70577.69
+520;2025-07-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;821280.00
+521;2025-07-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;1309722.44
+522;2025-07-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;133545.91
+523;2025-07-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;470109.72
+524;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;130250.89
+525;2025-07-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+526;2025-07-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1504810.36
+527;2025-07-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;297064.85
+528;2025-07-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;5721.45
+529;2025-07-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;501120.00
+530;2025-07-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;393468.38
+531;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;23391.06
+532;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;11981.13
+533;2025-08-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AB614PX;104400.00
+534;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;61690.08
+535;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;10440.00
+536;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;67173.29
+537;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+538;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;56255.09
+539;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;23547.46
+540;2025-08-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;207408.00
+541;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;48892.56
+542;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;69088.74
+543;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;126324.00
+544;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;14178.42
+545;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+546;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;190043.41
+547;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;28575.48
+548;2025-08-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;32096.53
+549;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;104687.60
+550;2025-08-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AF327TQ;28760.33
+551;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;64817.45
+552;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;429501.60
+553;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;22423.32
+554;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+555;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;227332.13
+556;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;251913.10
+557;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;4313.11
+558;2025-08-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AE892LM;6264.00
+559;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;60119.21
+560;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;511612.20
+561;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;16439.85
+562;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+563;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;534054.64
+564;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;8223.05
+565;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;101108.84
+566;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1581510.36
+567;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;29036.63
+568;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+569;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;111508.87
+570;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;74707.57
+571;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AH603JB;164221.20
+572;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;120019.19
+573;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+574;2025-08-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;14616.00
+575;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;25021.50
+576;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;38906.98
+577;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;11143.24
+578;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;38540.00
+579;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;NBR862;10440.00
+580;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;67179.65
+581;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;490053.61
+582;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;124670.05
+583;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;9778.10
+584;2025-08-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;MHT527;215988.32
+585;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;109450.61
+586;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;1227187.20
+587;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;19769.23
+588;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;15431.40
+589;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;11743.25
+590;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+591;2025-08-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;561710.68
+592;2025-08-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;154017.10
+593;2025-08-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;51951.08
+594;2025-08-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;132767.40
+595;2025-08-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;1227187.20
+596;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;15116.63
+597;2025-08-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+598;2025-08-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1488667.06
+599;2025-08-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;98299.91
+600;2025-08-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;4356.58
+601;2025-08-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;471540.00
+602;2025-08-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;416971.23
+603;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;40181.67
+604;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;1751.69
+605;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;64945.31
+606;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;37897.20
+607;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;9096.80
+608;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+609;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;124550.13
+610;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;4180.59
+611;2025-09-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AD537WG;116232.00
+612;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AD537WG;21414.97
+613;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;67424.07
+614;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;172468.80
+615;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;82946.04
+616;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+617;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;101128.88
+618;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;3713.51
+619;2025-09-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;6264.00
+620;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;46400.73
+621;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;63527.13
+622;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;275720.40
+623;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;15222.42
+624;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+625;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;193654.14
+626;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;17250.74
+627;2025-09-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;104400.00
+628;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;253359.12
+629;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;60100.08
+630;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;404236.80
+631;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;62974.50
+632;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+633;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;580035.74
+634;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;178394.71
+635;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AG145RN;11503.92
+636;2025-09-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AG145RN;116766.95
+637;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;99976.53
+638;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1643725.80
+639;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;20581.62
+640;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+641;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;266515.25
+642;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;19735.42
+643;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;75873.54
+644;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AH603JB;588669.84
+645;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;25158.48
+646;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+647;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;10467.14
+648;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;38802.82
+649;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;56953.19
+650;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;3588.58
+651;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;5578.44
+652;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;38620.74
+653;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;11743.25
+654;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;NBR862;18062.59
+655;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;177219.29
+656;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;50071.82
+657;2025-09-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;348000.00
+658;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;780854.50
+659;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;108251.65
+660;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;505992.00
+661;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;132256.90
+662;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;PCT205;15394.69
+663;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;11743.25
+664;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+665;2025-09-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;316836.15
+666;2025-09-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;96010.19
+667;2025-09-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;842160.00
+668;2025-09-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;403680.00
+669;2025-09-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;OSN934;20184.00
+670;2025-09-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;131866.25
+671;2025-09-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;869739.00
+672;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;10420.02
+673;2025-09-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+674;2025-09-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;2986661.49
+675;2025-09-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;96093.76
+676;2025-09-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;2851.31
+677;2025-09-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;421080.00
+678;2025-09-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;353034.47
+679;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AB614PX;83796.58
+680;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AB614PX;8710.94
+681;2025-10-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AB614PX;38280.00
+682;2025-10-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AB614PX;9778.51
+683;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AB614PX;52809.33
+684;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AB614PX;208434.60
+685;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AB614PX;9096.80
+686;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AB614PX;2256.01
+687;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AD537WG;40705.73
+688;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AD537WG;7785.14
+689;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AD537WG;29314.44
+690;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AD537WG;82110.60
+691;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AD537WG;10420.02
+692;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AD537WG;3508.61
+693;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;10420.02
+694;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+695;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;310068.14
+696;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;62771.02
+697;2025-10-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;104572.61
+698;2025-10-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AE892LM;24820.17
+699;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;87368.66
+700;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;670780.44
+701;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;22894.79
+702;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+703;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;615615.97
+704;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;227206.30
+705;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;101373.50
+706;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1478401.44
+707;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;10420.02
+708;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+709;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;337422.20
+710;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;45894.34
+711;2025-10-01;Costos Directos;Mantenimiento;Service de vehículos;Flota;Variable;Costo operativo;AH603JB;128760.00
+712;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;76776.55
+713;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AH603JB;713730.60
+714;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;65602.27
+715;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+716;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;202139.50
+717;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;10049.93
+718;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;50137.26
+719;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;279931.20
+720;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;14610.95
+721;2025-10-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;NBR862;12654.55
+722;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;38976.01
+723;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;NBR862;67173.29
+724;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;211724.17
+725;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;45417.03
+726;2025-10-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;MHT527;250560.00
+727;2025-10-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;35616.57
+728;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;111089.59
+729;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;504829.68
+730;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;12901.10
+731;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;11743.25
+732;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+733;2025-10-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;574152.55
+734;2025-10-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;180480.27
+735;2025-10-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;38685.06
+736;2025-10-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;133591.19
+737;2025-10-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;1587645.60
+738;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;16551.78
+739;2025-10-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+740;2025-10-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1720355.89
+741;2025-10-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;97764.16
+742;2025-10-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;3754.32
+743;2025-10-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;480240.00
+744;2025-10-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;420990.23
+745;2025-11-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AF327TQ;503208.00
+746;2025-11-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;131722.32
+747;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;69661.34
+748;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+749;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;235686.66
+750;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;44895.09
+751;2025-11-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;31320.00
+752;2025-11-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;41990.08
+753;2025-11-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AE892LM;17796.89
+754;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;87994.38
+755;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;492663.60
+756;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;26561.43
+757;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+758;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;510443.54
+759;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;152853.81
+760;2025-11-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AG145RN;579072.00
+761;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;114518.73
+762;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1449639.24
+763;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;16519.16
+764;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+765;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;302015.41
+766;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;39954.26
+767;2025-11-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;AH603JB;5916.00
+768;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;77402.28
+769;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AH603JB;640462.68
+770;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;69423.89
+771;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+772;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;343444.07
+773;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;22340.24
+774;2025-11-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;26184.56
+775;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;50762.98
+776;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;384867.12
+777;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;27128.54
+778;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;3617.11
+779;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;NBR862;3428.01
+780;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;263638.32
+781;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;73297.62
+782;2025-11-01;Costos Directos;Mantenimiento;Gomería de vehículos;Flota;Variable;Costo operativo;MHT527;10440.00
+783;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;120660.59
+784;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;689388.00
+785;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;19248.35
+786;2025-11-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;PCT205;60339.01
+787;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;12917.57
+788;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+789;2025-11-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;OSN934;214863.67
+790;2025-11-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;OSN934;65639.93
+791;2025-11-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;OSN934;382800.00
+792;2025-11-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;OSN934;41127.27
+793;2025-11-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;143489.52
+794;2025-11-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;641868.60
+795;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;11462.03
+796;2025-11-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+797;2025-11-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;1484301.95
+798;2025-11-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;661911.19
+799;2025-11-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;4380.04
+800;2025-11-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;428040.00
+801;2025-11-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;505647.16
+802;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AF327TQ;126747.72
+803;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AF327TQ;2530.16
+804;2025-12-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AF327TQ;8628.10
+805;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AF327TQ;4043.11
+806;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AF327TQ;208434.60
+807;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AF327TQ;16946.65
+808;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AF327TQ;12538.16
+809;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AE892LM;164074.63
+810;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AE892LM;30967.41
+811;2025-12-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AE892LM;299280.00
+812;2025-12-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;AE892LM;226804.18
+813;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AE892LM;87657.45
+814;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AE892LM;442134.00
+815;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AE892LM;21660.71
+816;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AE892LM;4933.94
+817;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AG145RN;671112.06
+818;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AG145RN;117023.23
+819;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AG145RN;113844.86
+820;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AG145RN;1651882.92
+821;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AG145RN;11462.03
+822;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AG145RN;37142.17
+823;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;AH603JB;661914.56
+824;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;AH603JB;15359.58
+825;2025-12-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;AH603JB;222386.62
+826;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;AH603JB;80849.50
+827;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;AH603JB;815033.40
+828;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;AH603JB;47353.04
+829;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;AH603JB;38698.80
+830;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;KDP418;285268.33
+831;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;KDP418;10195.88
+832;2025-12-01;Costos Directos;Mantenimiento;Mano de obra de vehículos;Flota;Variable;Costo operativo;KDP418;38280.00
+833;2025-12-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;KDP418;44463.47
+834;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;KDP418;50426.05
+835;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;KDP418;353707.20
+836;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;KDP418;23169.88
+837;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;KDP418;3617.11
+838;2025-12-01;Costos Directos;Combustible;Combustible;Flota;Variable;Costo operativo;MHT527;326130.68
+839;2025-12-01;Costos Directos;Peajes;Peajes;Flota;Variable;Costo operativo;MHT527;41845.73
+840;2025-12-01;Costos Directos;Mantenimiento;Repuestos de vehículos;Flota;Variable;Costo operativo;MHT527;117917.36
+841;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;MHT527;90194.02
+842;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;MHT527;534058.20
+843;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;MHT527;15931.21
+844;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;PCT205;12917.57
+845;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;PCT205;5288.97
+846;2025-12-01;Costos Directos;Seguros;Seguro automotor;Flota;Fijo;Costo operativo;OSN934;112125.84
+847;2025-12-01;Costos Directos;Sueldos;Sueldos de chofer y ayudante de la unidad;Flota;Fijo;Costo operativo;OSN934;33686.40
+848;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos de unidad (GPS, lubricantes, documentación);Flota;Fijo;Costo operativo;OSN934;11462.03
+849;2025-12-01;Costos Directos;Impuestos y tasas de flota;Impuesto automotor (patente);Flota;Fijo;Costo operativo;OSN934;27278.82
+850;2025-12-01;Costos Directos;Sueldos;Sueldos generales de flota (coordinación, vacaciones, aguinaldos);Flota;Fijo;Costo operativo;;4399773.77
+851;2025-12-01;Costos Directos;Otros gastos de flota;Otros gastos generales de flota;Flota;Fijo;Costo operativo;;56565.66
+852;2025-12-01;Costos Directos;Seguros;Seguro de cámara;Cámara;Fijo;Costo operativo;;4043.11
+853;2025-12-01;Costos Directos;Sueldos;Sueldo personal de cámara;Cámara;Fijo;Costo operativo;;577277.87
+854;2025-12-01;Costos Directos;Otros gastos de cámara;Otros gastos de cámara (incluye electricidad);Cámara;Fijo;Costo operativo;;491080.35
+855;2025-01-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+856;2025-02-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+857;2025-03-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+858;2025-04-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+859;2025-05-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+860;2025-01-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;350706.37
+861;2025-02-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;495124.07
+862;2025-03-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;516780.63
+863;2025-04-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;622241.67
+864;2025-05-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;880127.86
+865;2025-02-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;18792.00
+866;2025-03-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;48089.42
+867;2025-05-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;29335.54
+868;2025-01-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;86338.80
+869;2025-02-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;60204.00
+870;2025-03-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;86234.40
+871;2025-04-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;103878.00
+872;2025-05-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;63544.80
+873;2025-01-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;38271.65
+874;2025-02-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;175454.26
+875;2025-03-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;260642.58
+876;2025-04-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;352459.75
+877;2025-05-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;358767.70
+878;2025-01-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;59160.00
+879;2025-03-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;42201.96
+880;2025-04-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;279924.85
+881;2025-01-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;186972.63
+882;2025-02-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;185593.54
+883;2025-03-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;193420.98
+884;2025-04-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;219551.29
+885;2025-05-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;223670.19
+886;2025-01-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;31101.55
+887;2025-02-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;32017.64
+888;2025-03-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;33983.15
+889;2025-04-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;33983.15
+890;2025-05-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;35219.63
+891;2025-01-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1821958.87
+892;2025-02-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1647051.39
+893;2025-03-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1719297.31
+894;2025-04-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1828996.96
+895;2025-05-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;1816364.67
+896;2025-01-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1162685.94
+897;2025-02-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1185946.85
+898;2025-03-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1223263.20
+899;2025-04-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1271361.58
+900;2025-05-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1589436.94
+901;2025-01-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;51956.40
+902;2025-02-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;51008.66
+903;2025-03-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;50027.09
+904;2025-04-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;50856.02
+905;2025-05-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;51753.17
+906;2025-01-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;87000.00
+907;2025-02-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;87000.00
+908;2025-03-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;106441.99
+909;2025-04-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;97440.00
+910;2025-05-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;97440.00
+911;2025-01-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;148526.40
+912;2025-02-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;157435.20
+913;2025-03-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;157435.20
+914;2025-04-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;157435.20
+915;2025-05-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;157435.20
+916;2025-06-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+917;2025-06-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;1064610.06
+918;2025-06-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;30647.66
+919;2025-06-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;108402.00
+920;2025-06-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;268968.26
+921;2025-06-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;283968.00
+922;2025-06-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;215604.83
+923;2025-06-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;37813.87
+924;2025-06-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;3024226.38
+925;2025-06-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1948726.93
+926;2025-06-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;52608.55
+927;2025-06-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;97440.00
+928;2025-06-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;108192.92
+929;2025-06-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;157435.20
+930;2025-07-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+931;2025-07-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;678726.49
+932;2025-07-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;17256.20
+933;2025-07-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;44196.00
+934;2025-07-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;405669.26
+935;2025-07-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;50112.00
+936;2025-07-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;219100.03
+937;2025-07-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;37813.87
+938;2025-07-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2070884.07
+939;2025-07-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1483408.62
+940;2025-07-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;54227.45
+941;2025-07-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;180960.00
+942;2025-07-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;162257.78
+943;2025-07-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+944;2025-08-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+945;2025-08-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;717365.87
+946;2025-08-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;8216.41
+947;2025-08-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;77325.60
+948;2025-08-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;345379.40
+949;2025-08-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;297737.34
+950;2025-08-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;38630.05
+951;2025-08-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2060822.56
+952;2025-08-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1497187.42
+953;2025-08-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;54048.58
+954;2025-08-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;97440.00
+955;2025-08-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;345911.99
+956;2025-08-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+957;2025-09-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+958;2025-09-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;392523.51
+959;2025-09-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;23370.64
+960;2025-09-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;94830.00
+961;2025-09-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;319946.62
+962;2025-09-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;63684.00
+963;2025-09-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;304935.43
+964;2025-09-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;38630.05
+965;2025-09-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2170507.70
+966;2025-09-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1847707.03
+967;2025-09-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;54997.22
+968;2025-09-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;375840.00
+969;2025-09-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;408299.29
+970;2025-09-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+971;2025-10-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;48720.00
+972;2025-10-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;679679.68
+973;2025-10-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;42448.60
+974;2025-10-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;103564.80
+975;2025-10-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;605151.82
+976;2025-10-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;20880.00
+977;2025-10-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;262435.99
+978;2025-10-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;38630.05
+979;2025-10-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2120472.54
+980;2025-10-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1491836.17
+981;2025-10-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;67123.63
+982;2025-10-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;912630.00
+983;2025-10-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;82128.00
+984;2025-10-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+985;2025-11-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;67372.80
+986;2025-11-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;542741.87
+987;2025-11-01;Gastos de Administracion;Librería;Artículos de librería varios;Estructura;Variable;Costo operativo;;30485.94
+988;2025-11-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;91245.60
+989;2025-11-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;799566.44
+990;2025-11-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;215760.00
+991;2025-11-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;235197.31
+992;2025-11-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;48605.15
+993;2025-11-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;2153776.52
+994;2025-11-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;1548747.96
+995;2025-11-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;67125.65
+996;2025-11-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;854402.64
+997;2025-11-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;61248.00
+998;2025-11-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+999;2025-12-01;Gastos de Administracion;Alquiler;Alquiler de oficinas y depósito;Estructura;Fijo;Costo operativo;;83520.00
+1000;2025-12-01;Gastos de Administracion;Gastos bancarios;Gastos e impuestos bancarios;Estructura;Variable;Impuestos;;440174.03
+1001;2025-12-01;Gastos de Administracion;Limpieza;Limpieza de oficina (personal y artículos);Estructura;Fijo;Costo operativo;;59682.00
+1002;2025-12-01;Gastos de Administracion;Gastos de administración;Gastos varios de oficina;Estructura;Variable;Costo operativo;;434999.81
+1003;2025-12-01;Gastos de Administracion;Mantenimiento;Mantenimiento de oficinas y depósito;Estructura;Variable;Costo operativo;;441264.00
+1004;2025-12-01;Gastos de Administracion;Servicios;Servicios (electricidad, internet, telefonía, alarma);Estructura;Fijo;Costo operativo;;257674.38
+1005;2025-12-01;Gastos de Administracion;Seguros;Seguro de vida;Estructura;Fijo;Costo operativo;;48605.15
+1006;2025-12-01;Gastos de Administracion;Sueldos;Sueldo personal administrativo;Estructura;Fijo;Costo operativo;;3405385.81
+1007;2025-12-01;Gastos de Administracion;Cargas sociales;Cargas sociales y aportes;Estructura;Fijo;Costo operativo;;2192128.24
+1008;2025-12-01;Gastos de Administracion;Impuestos municipales;Tasa municipal de locales y depósito;Estructura;Fijo;Impuestos;;67125.65
+1009;2025-12-01;Gastos de Administracion;Honorarios;Honorarios profesionales;Estructura;Fijo;Costo operativo;;303456.00
+1010;2025-12-01;Gastos de Administracion;Gastos de administración;Marketing y publicidad;Estructura;Variable;Costo operativo;;117722.76
+1011;2025-12-01;Gastos de Administracion;Gastos de administración;Membresía de red empresarial;Estructura;Fijo;Costo operativo;;174730.80
+1012;2025-01-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;436329.17
+1013;2025-02-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;667665.77
+1014;2025-03-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;493584.67
+1015;2025-04-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;625844.98
+1016;2025-05-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;521901.17
+1017;2025-06-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;527978.95
+1018;2025-07-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;549170.82
+1019;2025-08-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;589415.29
+1020;2025-09-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;766418.79
+1021;2025-10-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;691104.37
+1022;2025-11-01;Gastos de Comercializacion;Impuestos provinciales;Ingresos Brutos;Estructura;Variable;Impuestos;;396312.49
+1023;2025-01-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;934786.65
+1024;2025-02-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;786433.62
+1025;2025-03-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;1355405.74
+1026;2025-04-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;1186576.75
+1027;2025-05-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;701496.66
+1028;2025-06-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;1004387.68
+1029;2025-07-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;959391.89
+1030;2025-08-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;1162692.82
+1031;2025-09-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;987848.68
+1032;2025-10-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;2164742.53
+1033;2025-11-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;1064487.21
+1034;2025-12-01;Gastos de Financiacion;Préstamos;Intereses de préstamos y de impuestos fuera de término;Estructura;Variable;Financiero;;957504.05
+1035;2025-01-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;2698044.00
+1036;2025-02-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3132000.00
+1037;2025-03-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3132000.00
+1038;2025-04-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3132000.00
+1039;2025-05-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3340800.00
+1040;2025-06-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;2923200.00
+1041;2025-07-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;2930160.00
+1042;2025-08-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3340800.00
+1043;2025-09-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3828000.00
+1044;2025-10-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3828000.00
+1045;2025-11-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3828000.00
+1046;2025-12-01;Retiro de socios;Retiros de socios;Retiros de socios;Estructura;Fijo;Retiro de socios;;3828000.00
+1047;2025-02-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;3854712.48
+1048;2025-04-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;1067438.52
+1049;2025-05-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;1360363.50
+1050;2025-06-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;539128.52
+1051;2025-07-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;336400.05
+1052;2025-08-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;284553.89
+1053;2025-09-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;623500.05
+1054;2025-10-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;650832.22
+1055;2025-11-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;2330676.59
+1056;2025-12-01;RESUMEN MENSUAL;Excepcionales;Gastos excepcionales (inversiones y otros);Estructura;Variable;Inversión;;1326861.28

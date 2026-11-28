@@ -1,0 +1,71 @@
+﻿cliente;rubro;plazo_pago_dias;base_plazo;frecuencia_facturacion;paga_parciales;medio_pago_habitual;estado_declarado;relacion_declarada;regimen_frio;modalidad
+Agro Pampa;Agroalimentos;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Almacén Gourmet del Norte;Gourmet;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Almacén Moreira;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;Congelada;Integral
+Amapola;Alimentos;15;Desde factura;Mensual;No;Efectivo;Inactivo;Regular;Congelada;Solo cámara
+Arándanos del Plata;Frutas congeladas;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Bodega Altamira;Vinos;7;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+Buen Gusto;Alimentos;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Buen Plato Catering;Catering;30;Desde factura;Quincenal;Sí;Echeq;Activo;Regular;No usa;Solo transporte
+Cacao Fino;Chocolatería;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Carnes del Litoral;Carnes;7;Desde factura;Por servicio;No;Efectivo;Activo;Esporádico;No usa;Solo transporte
+Catering Del Valle;Catering;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Regular;No usa;Solo transporte
+Cerdo de Campo;Carnes;15;Desde factura;Quincenal;No;Efectivo;Activo;Regular;Congelada;Integral
+Chacra Alta;Alimentos;15;Desde factura;Por servicio;No;Efectivo;Activo;Regular;No usa;Solo transporte
+Chipá Doña Rosa;Panificación;7;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+Cocina Verde;Alimentos saludables;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;No usa;Solo transporte
+Comida Viva;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Activo;Regular;Congelada;Paquetería en frío
+Corazón Natural;Alimentos;15;Desde factura;Por servicio;No;Efectivo;Activo;Esporádico;No usa;Solo transporte
+Costa Azul;Gastronomía;15;Desde factura;Quincenal;No;Transferencia;Inactivo;Regular;Congelada;Integral
+De Origen;Alimentos;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Delta Foods;Alimentos;7;Desde factura;Por servicio;Sí;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Diagnóstico Animal Norte;Laboratorio veterinario;15;Desde factura;Quincenal;No;Transferencia;Activo;Regular;No usa;Solo transporte
+Distribuidora Atalaya;Distribuidora;15;Desde factura;Mensual;No;Transferencia;Activo;Regular;Congelada;Integral
+Distribuidora Cuatro Vientos;Distribuidora;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Distribuidora Montaña;Distribuidora;15;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Don Anselmo;Alimentos;15;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;Congelada;Integral
+Dulce Campo;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;No usa;Solo transporte
+Eventos Mesa Larga;Catering;15;Desde factura;Mensual;No;Efectivo;Activo;Regular;Congelada;Solo cámara
+Factoría Dulce;Pastelería;15;Desde factura;Quincenal;Sí;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Fermentia;Levaduras y panificación;15;Desde factura;Mensual;No;Mixto;Activo;Regular;Refrigerada;Solo cámara
+Fermentos Vivos;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;Refrigerada;Paquetería en frío
+Finca Los Aromos;Alimentos;15;Desde factura;Quincenal;No;Transferencia;Inactivo;Regular;Congelada;Integral
+Frigorífico Pampa Central;Carnes;15;Desde factura;Quincenal;No;Transferencia;Inactivo;Regular;No usa;Solo transporte
+Frutos del Sur;Frutas congeladas;15;Desde factura;Quincenal;Sí;Efectivo;Activo;Regular;Congelada;Integral
+Frutteria Bella;Frutas;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Gran Sabor;Alimentos;15;Desde factura;Por servicio;Sí;Transferencia;Activo;Regular;No usa;Solo transporte
+Granja San Roque;Alimentos;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Regular;No usa;Solo transporte
+Grano Tostado;Café;7;Desde factura;Por servicio;No;Efectivo;Activo;Esporádico;No usa;Solo transporte
+Grupo Brújula;Alimentos;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Grupo Ceibo;Alimentos;15;Desde factura;Quincenal;No;Mixto;Activo;Regular;No usa;Solo transporte
+Hielo Glaciar;Hielo;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Hogar Vegano;Alimentos veganos;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;Congelada;Integral
+Huellitas Pet Food;Alimento para mascotas;15;Desde factura;Mensual;No;Efectivo;Activo;Regular;No usa;Solo transporte
+La Canasta;Alimentos;7;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+La Escarcha;Congelados;15;Desde factura;Por servicio;Sí;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+La Lombarda;Alimentos;15;Desde factura;Quincenal;No;Transferencia;Inactivo;Regular;No usa;Solo transporte
+La Perdiz;Gastronomía;7;Desde factura;Por servicio;No;Efectivo;Activo;Esporádico;No usa;Solo transporte
+La Serena;Lácteos;15;Desde factura;Quincenal;Sí;Echeq;Activo;Regular;Refrigerada;Solo cámara
+La Tarantella;Gastronomía;15;Desde factura;Quincenal;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Le Pain Doré;Panificación;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Lácteos Del Prado;Lácteos;7;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Mar Austral;Pescados;15;Desde factura;Quincenal;No;Transferencia;Activo;Regular;Congelada;Integral
+Masa Madre Panes;Panificación;15;Desde factura;Por servicio;No;Efectivo;Activo;Esporádico;No usa;Solo transporte
+Mate y Yerba;Alimentos;15;Desde factura;Por servicio;No;Efectivo;Inactivo;Esporádico;No usa;Solo transporte
+Melisa Alimentos;Alimentos;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Mimos Pastelería;Pastelería;7;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+Nogal Café;Gastronomía;15;Desde factura;Quincenal;No;Transferencia;Activo;Regular;No usa;Solo transporte
+Nutribien;Alimentos saludables;15;Desde factura;Quincenal;No;Transferencia;Activo;Regular;Congelada;Integral
+Orgánicos del Valle;Alimentos orgánicos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;No usa;Solo transporte
+Otro Rumbo;Alimentos;15;Desde factura;Por servicio;No;Transferencia;Activo;Regular;Congelada;Integral
+Polar Cream;Helados;15;Desde factura;Mensual;No;Transferencia;Activo;Regular;Congelada;Integral
+Quinoa Andina;Alimentos;15;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+Raíz Guaraní;Productos de mandioca;15;Desde factura;Quincenal;No;Efectivo;Activo;Regular;No usa;Solo transporte
+Rutalog;Logística;15;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;No usa;Solo transporte
+Santa Lucía;Alimentos;7;Desde factura;Por servicio;No;Transferencia;Activo;Esporádico;Congelada;Solo cámara
+Sol de Campo;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;Refrigerada;Paquetería en frío
+Trattoria Vesubio;Gastronomía;7;Desde factura;Otro;No;Efectivo;Inactivo;Regular;No usa;Solo transporte
+Verdelia;Alimentos veganos;45;Desde factura;Mensual;Sí;Efectivo;Activo;Regular;Congelada;Integral
+Vitalia;Alimentos saludables;15;Desde factura;Mensual;No;Transferencia;Inactivo;Regular;Congelada;Integral
+Wafi Snacks;Snacks;7;Desde factura;Por servicio;No;Transferencia;Inactivo;Esporádico;No usa;Solo transporte
+Ñandubay;Alimentos;15;Desde factura;Quincenal;No;Efectivo;Inactivo;Regular;Congelada;Integral

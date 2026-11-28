@@ -1,0 +1,13 @@
+﻿patente;marca;modelo;anio_modelo;tipo_unidad;vida_util_anios;valor_reposicion_usd;combustible;rendimiento_km_l;fecha_alta;fecha_alta_estimada;estado;inoperativa_desde;fecha_baja
+AF327TQ;Renault;Kangoo PH3 Confort 1.6 1P;2018;Chica;4;17037;Nafta;8.0;1/2/2018;Sí;Operativa;;
+AE892LM;Peugeot;Partner Confort 1.6;2019;Chica;4;16731;Nafta y GNC;8.0;1/6/2019;Sí;Operativa;;
+AG145RN;Ford;Transit 2.2L 350M TE;2022;Grande;8;32079;Gasoil;7.5;1/12/2022;Sí;Operativa;;
+AH603JB;Renault;Kangoo Express 2A 1.6 SCE 114;2024;Chica;4;17037;Nafta;8.0;20/12/2024;Sí;Operativa;;
+AJ258KV;Fiat;Fiorino Endurance 1.3 MT;2026;Chica;4;14456;Nafta;9.5;1/6/2026;Sí;Operativa;;
+KDP418;Fiat;Strada Working 1.4;2011;Chica;4;15038;Nafta;9.0;1/10/2011;Sí;Inoperativa;1/7/2026;
+MHT527;Iveco;Daily 40S14 Paso 3000;2013;Grande;8;45140;Gasoil;6.5;1/11/2013;Sí;Operativa;;
+OSN934;Iveco;Daily 55C16 Paso 3300;2015;Grande;8;50122;Gasoil;5.5;1/12/2015;Sí;Operativa;;
+AB614PX;Citroen;Berlingo Furgon 1.4l Business AM54;2016;Chica;4;20256;Nafta;8.5;1/9/2016;Sí;Vendida;;1/11/2025
+AD537WG;Renault;Kangoo PH3 Confort 1.6 1P;2018;Chica;4;17037;Nafta (y GNC ocasional);8.0;1/5/2018;Sí;Vendida;;1/11/2025
+NBR862;Fiat;Strada Working 1.4;2012;Chica;4;15038;Nafta;9.0;1/12/2012;Sí;Vendida;;1/11/2025
+PCT205;Peugeot;Partner Prescence AA 1.4;2014;Chica;4;16731;Nafta;8.0;1/10/2014;Sí;Inoperativa;1/8/2025;
