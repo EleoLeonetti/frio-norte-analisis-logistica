@@ -93,9 +93,14 @@ El informe completo en PDF está en [`powerbi/frio_norte.pdf`](powerbi/frio_nort
 ## Cómo está construido
 
 ```
-Planillas Excel ──► Power Query ──► CSV ──► SQL Server ──────────────────────► Power BI
-                    (preparación    │       staging → tablas limpias → vistas   (modelo estrella,
-                    y anonimización)│       (validación: 23 controles)          medidas DAX, tablero)
+Planillas Excel
+   │  Power Query: preparación y anonimización
+   ▼
+CSV
+   │  SQL Server: staging → tablas limpias → vistas
+   │  (validación: 23 controles)
+   ▼
+Power BI: modelo estrella, medidas DAX y tablero
 ```
 
 **SQL Server** (8 scripts, re-ejecutables):
